@@ -2,6 +2,7 @@
   // The home page: a wall poster you scroll. Four stacked bands (products, models, compute, capital), each
   // a set of straight dotted timelines with one organisation per row, newest first, over an engraved
   // octopus. Point at a marker to light up its deals; click, tap or press Enter to pin it and read them.
+  import { tick } from 'svelte';
   import { U } from './lib/shim.js';
 
   let { c } = $props(); // { all, books, links, notes, open(id), sector(b) } from the app logic
@@ -79,8 +80,9 @@
         const x = pad + it.ci * colW + 14, yy = y0 + it.ri * row + row / 2;
         if (it.box) { boxes.push({ t: it.box, x: x - 12, y: yy - 13, w: Math.min(colW - 14, it.box.length * 9.2 + 26) }); continue; }
         const deg = it.b.in.length + it.b.out.length, max = Math.floor((colW - 40) / 7.1);
+        const name = it.b.title.length > max ? it.b.title.slice(0, max - 1) + '…' : it.b.title;
         const n = { id: it.b.id, b: it.b, deg, x, y: yy, r: 4.6 + Math.sqrt(Math.min(deg, 60)) * 0.82, shape: it.shape,
-          name: it.b.title.length > max ? it.b.title.slice(0, max - 1) + '…' : it.b.title };
+          name, pw: Math.min(colW - 6, 36 + name.length * 7.4) };
         nodes.push(n); pos[n.id] = n;
         const e = ext[it.ci] || (ext[it.ci] = { x, a: yy, b: yy }); e.b = yy;
       }
@@ -99,7 +101,7 @@
 
   // ---------- state ----------
   let hover = $state(null), sel = $state(null), filter = $state(null), q = $state('');
-  let sheet;
+  let sheet, tools, panel;
   const active = $derived(hover || sel);
   const hasType = (from, to) => !filter || !c.notes || (c.notes[from + '|' + to] || []).some((d) => d.t === filter);
   const types = $derived(c.notes ? Object.keys(DEAL).filter((t) => Object.values(c.notes).some((ds) => ds.some((d) => d.t === t))) : []);
@@ -122,21 +124,38 @@
     return hit.sort((a, b) => (b.b.title.toLowerCase().startsWith(t) - a.b.title.toLowerCase().startsWith(t)) || b.deg - a.deg).slice(0, 7);
   });
   const picked = $derived(sel && L.pos[sel]);
+  // the side panel swaps to the left edge when the pinned marker would sit under it on the right
+  const swap = $derived(!!picked && !!sheet && sheet.getBoundingClientRect().left + picked.x - 13 + picked.pw > document.documentElement.clientWidth - 400);
   const deals = (from, to) => (c.notes && c.notes[from + '|' + to]) || [];
   const dealDate = (d) => (/-/.test(d) ? new Date(d + '-01T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short', year: 'numeric' }) : d);
   const byDeg = (a, b) => (L.pos[b]?.deg || 0) - (L.pos[a]?.deg || 0);
   const about = (n) => `${n.b.title}, ${SECTOR[c.sector(n.b)] || 'organisation'}${n.b.year ? ', founded ' + n.b.year : ''}, ${n.b.in.length} backers, backs ${n.b.out.length}`;
 
   const still = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function reveal(id) { // bring a marker to the middle of the window
+  // up to 860px wide the panel is a bottom sheet over the lower 62% of the window (see the CSS)
+  const narrow = () => window.innerWidth <= 860, sheetTop = () => panel?.offsetTop ?? window.innerHeight * 0.38;
+  const bar = () => (parseFloat(getComputedStyle(tools).top) || 0) + tools.offsetHeight; // the toolbar's foot once stuck
+  function reveal(id) { // bring a marker to the middle of what the panel leaves visible
     const n = L.pos[id]; if (!n || !sheet) return;
-    const top = sheet.getBoundingClientRect().top + window.scrollY + n.y - window.innerHeight * 0.42;
+    const at = narrow() ? (bar() + sheetTop()) / 2 : window.innerHeight * 0.42;
+    const top = sheet.getBoundingClientRect().top + window.scrollY + n.y - at;
     window.scrollTo({ top: Math.max(0, top), behavior: still() ? 'auto' : 'smooth' });
   }
-  function pick(id, scroll = true) { sel = id; q = ''; hover = null; if (scroll) reveal(id); }
-  function key(e, id) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(id, false); } }
+  const covered = (id) => { // on a narrow screen: behind the toolbar or the bottom sheet
+    const y = sheet.getBoundingClientRect().top + L.pos[id].y;
+    return narrow() && (y < bar() + L.row / 2 || y > sheetTop() - L.row / 2);
+  };
+  async function pick(id, scroll = true) {
+    sel = id; q = ''; hover = null; byKey = false;
+    await tick(); // the open panel is what gets measured, and what makes room to scroll the last rows clear of it
+    if (scroll || covered(id)) reveal(id);
+  }
+  // opened from the keyboard, focus goes into the panel (it sits after every marker in tab order) and comes back on close
+  let byKey = false;
+  function key(e, id) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(id, false).then(() => { byKey = true; panel?.focus(); }); } }
+  function close() { const back = byKey && sheet.querySelector('.node.sel'); sel = null; if (back) back.focus(); }
   $effect(() => {
-    const onKey = (e) => { if (e.key === 'Escape') { if (q) q = ''; else sel = null; } };
+    const onKey = (e) => { if (e.key === 'Escape') { if (q) q = ''; else close(); } };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
@@ -159,7 +178,7 @@
     </ul>
   </header>
 
-  <div class="tools">
+  <div class="tools" bind:this={tools}>
     <div class="search">
       <label for="find">Find a company or investor</label>
       <input id="find" type="search" placeholder="Find a company or investor…" autocomplete="off" bind:value={q}
@@ -210,7 +229,7 @@
               onfocus={() => (hover = n.id)} onblur={() => { if (hover === n.id) hover = null; }}
               onclick={() => pick(n.id, false)} onkeydown={(e) => key(e, n.id)}>
               <rect class="hit" x="-14" y={-L.row / 2} width={L.colW - 4} height={L.row} />
-              <rect class="plate" x="-13" y="-13" width={Math.min(L.colW - 6, 36 + n.name.length * 7.4)} height="29" />
+              <rect class="plate" x="-13" y="-13" width={n.pw} height="29" />
               <path class="mark" class:solid={n.b.in.length > 0} d={shapePath(n.shape, n.r)} />
               <text class="lab" x="17" y="-1">{n.name}</text>
               <text class="sub" x="17" y="12">{n.b.year ? '(' + n.b.year + ')' : ''}</text>
@@ -226,8 +245,8 @@
 
   {#if picked}
     {@const b = picked.b}
-    <aside class="panel" aria-label={b.title}>
-      <button class="x" aria-label="Close" onclick={() => (sel = null)}>×</button>
+    <aside class="panel" class:left={swap} bind:this={panel} tabindex="-1" aria-label={b.title}>
+      <button class="x" aria-label="Close" onclick={close}>×</button>
       <div class="eyebrow">{SECTOR[c.sector(b)] || 'Organisation'}{b.year ? ' · founded ' + b.year : ''}</div>
       <h2>{b.title}</h2>
       {#if b.author}<div class="where">{b.author}</div>{/if}
@@ -324,6 +343,7 @@
   .panel { position: fixed; z-index: 30; top: var(--hdr-vis, 0px); right: 0; bottom: 0; width: min(400px, 100%); box-sizing: border-box; padding: 22px 22px 40px; overflow-y: auto; overscroll-behavior: contain;
     background: color-mix(in srgb, var(--paper) 96%, transparent); backdrop-filter: blur(8px); border-left: 1.5px solid var(--ink); animation: slide .26s var(--ease-out, ease-out) both; }
   @keyframes slide { from { opacity: 0; transform: translateX(16px); } }
+  .panel:focus { outline: none; }
   .x { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; background: none; border: 0; color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer; }
   .x:hover { color: var(--accent); }
   .panel h2 { font-size: 32px; font-weight: 800; line-height: 1.05; letter-spacing: -.02em; margin: 8px 34px 4px 0; }
@@ -349,6 +369,12 @@
   .note { margin-top: 2px; font: 400 14px/1.5 var(--display); color: rgb(var(--ink-rgb) / .9); }
   .note a { font: 500 11.5px var(--mono); color: var(--accent); white-space: nowrap; }
 
+  @media (min-width: 861px) { .panel.left { left: 0; right: auto; border-left: 0; border-right: 1.5px solid var(--ink); } }
+  @media (max-width: 860px) {
+    .wall:has(.panel) { padding-bottom: 62dvh; }
+    .panel { top: auto; height: 62dvh; width: 100%; border-left: 0; border-top: 1.5px solid var(--ink); animation-name: rise; }
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+  }
   @media (max-width: 700px) {
     .lead { padding: 28px 16px 4px; }
     .tools { padding: 10px 16px; }
@@ -356,8 +382,6 @@
     .chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 0 16px; scrollbar-width: none; }
     .chips button { flex: none; }
     .credit { padding: 16px 16px 32px; }
-    .panel { top: auto; height: 62dvh; width: 100%; border-left: 0; border-top: 1.5px solid var(--ink); animation-name: rise; }
-    @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
   }
   @media (prefers-reduced-motion: reduce) { .link, .panel { animation: none; } .node, .mark, .chips button { transition: none; } }
 </style>
