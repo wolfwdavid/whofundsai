@@ -422,7 +422,7 @@ P.GEN3 = [
   { name: 'ROBOTICS & AUTONOMY', mark: 'saucer2', color: '#7ba03c' },
   { name: 'HEALTH & SCIENCE', mark: 'butterfly', color: '#a34a9c' },
   { name: 'DEFENSE', mark: 'sword', color: '#4a3b52' },
-  { name: 'BIG TECH', mark: 'column', color: '#7fa8e6' },
+  { name: 'BIG TECH', mark: 'column', color: '#2f5590' },
   { name: 'VENTURE CAPITAL', mark: 'briefcase', color: '#6e6e6e' },
   { name: 'SOVEREIGN & STATE', mark: 'lyre', color: '#8a5a3a' },
   { name: 'MISC', mark: 'diamond', color: '#141414' }
@@ -871,7 +871,7 @@ P._storyEl = function (st, box) {
     return h('a', { key: i, href: '/' + x.author, className: 'au-lnk', onClick: self._linkGo(function () { self.goAuthor(x.author); }) }, x.name);
   };
   var mono = { fontFamily: "'IBM Plex Mono',monospace", fontSize: '11px', letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--mut)', textAlign: 'left', fontWeight: 400, padding: '0 16px 8px 0' };
-  var cell = { padding: '8px 16px 8px 0', borderTop: '1px solid rgb(var(--ink-rgb) / .15)', verticalAlign: 'top' };
+  var cell = { padding: '8px 16px 8px 0', borderTop: '1px solid rgba(20,20,20,.15)', verticalAlign: 'top' };
   return h('section', { className: 'bj-story', style: Object.assign({ maxWidth: '700px', marginTop: '64px' }, box) },
     h('h2', { style: { fontFamily: "'Instrument Serif',serif", fontWeight: 400, fontSize: '30px', margin: '0 0 14px' } }, st.heading),
     st.paras.map(function (p, i) { return h('p', { key: i, style: { fontSize: '16px', lineHeight: 1.7, margin: '0 0 14px', textWrap: 'pretty' } }, p.map(part)); }),
@@ -1128,7 +1128,7 @@ P.neighborhood = function (b, W, showAll) {
     return R('marker', { id: id, viewBox: '0 0 10 10', refX: 8, refY: 5, markerWidth: 6.5, markerHeight: 6.5, orient: 'auto-start-reverse' },
       R('path', { d: 'M0 1 L9 5 L0 9 z', fill: col }));
   };
-  var defs = R('defs', { key: 'defs' }, arrow('ngA-out', '#e8743b'), arrow('ngA-in', '#7fa8e6'), arrow('ngA-both', '#ece8de'));
+  var defs = R('defs', { key: 'defs' }, arrow('ngA-out', '#9c3d22'), arrow('ngA-in', '#2f5590'), arrow('ngA-both', '#141414'));
   var kids = [defs];
   items.forEach(function (n) {
     var it = n.it, k = it.k || 'more';
@@ -1138,7 +1138,7 @@ P.neighborhood = function (b, W, showAll) {
       onClick: go, tabIndex: 0, role: 'link', 'aria-label': it.more ? 'Show ' + it.more + ' more' : books[it.id].title,
       onKeyDown: function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(e); } }
     };
-    var dotFill = k === 'out' ? '#e8743b' : k === 'in' ? '#7fa8e6' : k === 'both' ? '#ece8de' : 'var(--card)';
+    var dotFill = k === 'out' ? '#9c3d22' : k === 'in' ? '#2f5590' : k === 'both' ? '#141414' : 'var(--card)';
     gProps.children = [
       n.d ? R('path', { key: 'e', className: 'ng-e ' + k, d: n.d, pathLength: 1,
         markerEnd: k === 'both' || k === 'out' || k === 'in' ? 'url(#ngA-' + k + ')' : null,
@@ -1515,7 +1515,7 @@ P.atlasUi = function (focus) {
       h('div', { className: 'eyebrow' }, 'Biggest neighbourhoods'),
       h('div', { className: 'atlas-regs' }, regs.map(function (x) {
         return h('button', { key: x.i, onClick: function () { if (self._atlas) self._atlas.flyToRegion(x.i); } },
-          h('span', { className: 'sw', style: { background: ['#c4682e', '#7fa8e6', '#3f7d7d', '#7d4a66', '#8a5a3a', '#2e8156', '#a34a9c', '#8c6d24', '#c33d2e', '#4a3b52'][x.i % 10] } }),
+          h('span', { className: 'sw', style: { background: ['#c4682e', '#2f5590', '#3f7d7d', '#7d4a66', '#8a5a3a', '#2e8156', '#a34a9c', '#8c6d24', '#c33d2e', '#4a3b52'][x.i % 10] } }),
           h('span', { className: 'nm' }, x.r.name), h('span', { className: 'sz' }, x.r.size));
       })));
   }
@@ -1527,7 +1527,13 @@ P.renderVals = function () {
   var Pr = this.props;
   var warm = Pr.warmPaper != null ? Pr.warmPaper : true;
   var heroStyle = Pr.heroStyle != null ? Pr.heroStyle : 'dense wall';
-  var accent = Pr.accent != null ? Pr.accent : '#e8743b';
+  var accent = Pr.accent != null ? Pr.accent : '#9c3d22';
+  if (typeof document !== 'undefined') {
+    var r = document.documentElement.style;
+    r.setProperty('--paper', warm ? '#f7f5f0' : '#ffffff');
+    r.setProperty('--card', warm ? '#fdfcfa' : '#ffffff');
+    r.setProperty('--accent', accent);
+  }
   var vw = this.state.vw || (typeof window !== 'undefined' ? window.innerWidth : 1280);
   var m = vw < 640; var mid = vw < 1100;
   var route = this.state.route;
@@ -1542,19 +1548,16 @@ P.renderVals = function () {
   // floating address bar. Every other page keeps the paper background.
   var hv = page === 'home' ? this._homeVariant() : null;
   if (typeof document !== 'undefined') {
+    var homeBg = page === 'home' ? (hv ? (this._wallDark ? '#2e2a25' : '#ede6d6') : '#141414') : '';
+    document.documentElement.style.background = homeBg;
+    if (document.body) document.body.style.background = homeBg;
+    var tcMeta = document.querySelector('meta[name="theme-color"]');
+    if (tcMeta) tcMeta.setAttribute('content', page === 'home' ? homeBg : (warm ? '#f7f5f0' : '#ffffff'));
   }
 
   var go = function (fn) { return function (e) { if (e && e.preventDefault) e.preventDefault(); fn(); }; };
-  // Home is the wall chart (src/Chart.svelte). The object is rebuilt only when the deals file arrives,
-  // so the chart does not redo its layout on every render.
-  if (page === 'home') {
-    this._loadNotes();
-    if (!this._chart || this._chart.notes !== (this._notes || null)) this._chart = { all: all, books: books, links: DATA.MENTIONS || [], notes: this._notes || null,
-      open: function (id) { self.goBook(id); }, sector: function (b) { return self.genreOf(b).name; } };
-  }
   var vals = {
-    chart: this._chart || null,
-    pgHome: false, pgHomeX: false, pgChart: page === 'home', pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
+    pgHome: page === 'home' && !hv, pgHomeX: !!hv, pgBook: page === 'book' && !this._vNext(), pgBookNext: page === 'book' && this._vNext(), pgSearch: page === 'search',
     pgStats: page === 'stats', pgNetwork: page === 'network', pgAbout: page === 'about',
     pgNetMap: page === 'network' && this._netMode() === 'map', pgExplorer: page === 'network' && this._netExplorer(),
     pgAtlas: page === 'network' && this._netMode() === 'atlas', pgStars: page === 'network' && this._netMode() === 'stars',
@@ -1565,11 +1568,11 @@ P.renderVals = function () {
     goStats: go(function () { self.navigate({ page: 'stats' }, '#/stats'); }),
     goNetwork: go(function () { if (self.state.xView) self.setState({ xView: null }); self.navigate({ page: 'network' }, '#/network'); }),
     goAbout: go(function () { self.navigate({ page: 'about' }, '#/about'); }),
-    showChrome: true,
+    showChrome: page !== 'home',
     showFooter: page !== 'home' && page !== 'network',
     showHeaderSearch: page !== 'home' && page !== 'network',
-    navText: !m,
-    navIcons: m,
+    navText: page !== 'home' && !m,
+    navIcons: page !== 'home' && m,
     // phones: one compact row. Pages with a header search show the mark + search + icons (the wordmark
     // makes room); the network (its map has its own search) keeps the wordmark.
     hdrRow: { position: 'relative', maxWidth: '1240px', margin: '0 auto', display: 'flex', alignItems: 'center', gap: m ? '6px' : '6px', padding: m ? '7px 10px 7px 14px' : '10px 20px', boxSizing: 'border-box' },
@@ -1577,9 +1580,9 @@ P.renderVals = function () {
     hdrSpacer: { flex: m && page !== 'home' && page !== 'network' ? '0 0 0' : '1' },
     hdrPh: vw < 360 ? 'Search…' : 'Search a company…',
     hdrSearchWrap: m ? { position: 'static', flex: '1 1 auto', minWidth: 0, margin: '0 2px 0 6px' } : { position: 'relative', marginRight: '8px' },
-    hdrInput: { height: m ? '38px' : '40px', border: '1.5px solid var(--ink)', borderRadius: '999px', padding: m ? '0 14px' : '0 18px', fontSize: '16px', background: 'var(--card)', color: 'var(--ink)', fontFamily: 'inherit', boxSizing: 'border-box', boxShadow: m ? '0 2px 0 rgb(var(--ink-rgb) / .85)' : '0 3px 0 rgb(var(--ink-rgb) / .85)', width: m ? '100%' : '240px', minWidth: 0 },
+    hdrInput: { height: m ? '38px' : '40px', border: '1.5px solid var(--ink)', borderRadius: '999px', padding: m ? '0 14px' : '0 18px', fontSize: '16px', background: 'var(--card)', color: 'var(--ink)', fontFamily: 'inherit', boxSizing: 'border-box', boxShadow: m ? '0 2px 0 rgba(20,20,20,.85)' : '0 3px 0 rgba(20,20,20,.85)', width: m ? '100%' : '240px', minWidth: 0 },
     bookHero: { display: 'grid', gridTemplateColumns: m ? '1fr' : mid ? '180px minmax(0,1fr)' : '210px minmax(0,1fr) 340px', gap: m ? '28px' : '44px', alignItems: 'start' },
-    coverWrap: { boxShadow: '10px 10px 0 rgb(var(--ink-rgb) / .12)', maxWidth: m ? '180px' : 'none' },
+    coverWrap: { boxShadow: '10px 10px 0 rgba(20,20,20,.12)', maxWidth: m ? '180px' : 'none' },
     graphPanel: { border: '1.5px solid var(--ink)', borderRadius: '18px', background: 'var(--card)', padding: '18px 18px 10px', gridColumn: mid && !m ? '1 / -1' : 'auto', maxWidth: mid && !m ? '540px' : 'none' },
     statsCols: { display: 'grid', gridTemplateColumns: vw < 900 ? '1fr' : '1fr 1fr', gap: '44px 56px', alignItems: 'start' },
     shuffleChips: function () {
@@ -1666,7 +1669,7 @@ P.renderVals = function () {
   // one row (and the whole card reads tighter). Desktop keeps its fluid clamp padding.
   vals.heroCard = {
     pointerEvents: 'auto', background: 'var(--card)', border: '1.5px solid var(--ink)', borderRadius: '20px',
-    boxShadow: '0 30px 70px rgb(var(--ink-rgb) / .22)', maxWidth: '680px', width: '100%', textAlign: 'center', boxSizing: 'border-box',
+    boxShadow: '0 30px 70px rgba(20,20,20,.22)', maxWidth: '680px', width: '100%', textAlign: 'center', boxSizing: 'border-box',
     padding: m ? '20px 16px 18px' : 'clamp(28px,5.5vw,52px) clamp(20px,6vw,60px) clamp(26px,4.5vw,44px)'
   };
   // Mobile: tighten the hero — smaller arc/paragraph and reduced vertical gaps.
@@ -1692,7 +1695,6 @@ P.renderVals = function () {
   var navBtnActive = { color: 'var(--accent)' };
   vals.navBtnNetwork = vals.pgNetwork ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;
   vals.navBtnStats = vals.pgStats ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;
-  vals.navBtnNew = vals.pgNew ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;
   vals.navBtnAbout = vals.pgAbout ? Object.assign({}, navBtnBase, navBtnActive) : navBtnBase;
   // Active icon = full opacity + accent color (no fill/circle — matches the desktop text nav's
   // own active treatment of underline+accent). Every key the active variant touches (opacity/
@@ -1784,7 +1786,7 @@ P.renderVals = function () {
         inner.background = '#141414';
         inner.padding = '4px';
         inner.boxSizing = 'border-box';
-        inner.boxShadow = '0 6px 14px rgb(var(--ink-rgb) / .20)';
+        inner.boxShadow = '0 6px 14px rgba(20,20,20,.20)';
       } else if (wallMode === 'light') {
         // Gentle per-item scatter with a light overlap — textured, not packed.
         wrap.transform = 'rotate(' + (((h1 % 11) - 5) * 0.8).toFixed(2) + 'deg) translateY(' + (((h2 % 9) - 4) * 1.1).toFixed(1) + 'px)';
@@ -1792,7 +1794,7 @@ P.renderVals = function () {
         inner.background = '#141414';
         inner.padding = '3px';
         inner.boxSizing = 'border-box';
-        inner.boxShadow = '0 4px 10px rgb(var(--ink-rgb) / .12)';
+        inner.boxShadow = '0 4px 10px rgba(20,20,20,.12)';
       } else {
         wrap.transform = 'rotate(' + (((h1 % 9) - 4) * 1.2).toFixed(2) + 'deg)';
       }
@@ -1807,7 +1809,7 @@ P.renderVals = function () {
     };
     vals.wallFade = heroStyle === 'plain paper' ? {
       position: 'absolute', inset: 0, pointerEvents: 'none', zIndex: 1,
-      background: 'repeating-linear-gradient(90deg, transparent 0, transparent 88px, rgb(var(--ink-rgb) / .05) 88px, rgb(var(--ink-rgb) / .05) 89.5px)'
+      background: 'repeating-linear-gradient(90deg, transparent 0, transparent 88px, rgba(20,20,20,.05) 88px, rgba(20,20,20,.05) 89.5px)'
     } : { display: 'none' };
     var seed = this.state.chipSeed || 0;
     var chipN = m ? 2 : 5, chipMax = m ? 16 : 22;  // short pills; 2 on mobile so they never wrap
@@ -2211,6 +2213,6 @@ P.renderVals = function () {
 };
 
 // Default props mirror the design defaults.
-var DEFAULT_PROPS = { coverMode: 'ink, color on hover', heroStyle: 'dense wall', warmPaper: true, accent: '#e8743b', coverBorder: 'ink' };
+var DEFAULT_PROPS = { coverMode: 'ink, color on hover', heroStyle: 'dense wall', warmPaper: true, accent: '#9c3d22', coverBorder: 'ink' };
 
 export function createApp() { return new WhoFundsAI(DEFAULT_PROPS); }

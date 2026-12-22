@@ -14,7 +14,7 @@
 (function () {
   'use strict';
   var PAL = ['#c4682e', '#2f5590', '#3f7d7d', '#7d4a66', '#8a5a3a', '#2e8156', '#a34a9c', '#8c6d24', '#c33d2e', '#4a3b52'];
-  var OUT = '#e8743b', IN = '#7fa8e6', INK = '#ece8de', PAPER = '#0b0b0c';
+  var OUT = '#9c3d22', IN = '#2f5590', INK = '#141414', PAPER = '#f7f5f0';
   var SERIF = "'Instrument Serif', Georgia, serif", MONO = "'IBM Plex Mono', monospace";
   var hexA = function (hex, a) {
     var n = parseInt(hex.slice(1), 16);
@@ -312,7 +312,7 @@
       c.globalAlpha = focus >= 0 ? 0.35 : 1;
       c.beginPath(); c.arc(sx, sy, sr, 0, 6.2832);
       c.fillStyle = hexA(col, R.name ? 0.07 : 0.03); c.fill();
-      c.setLineDash([3, 5]); c.lineWidth = 1; c.strokeStyle = 'rgba(236,232,222,0.14)'; c.stroke(); c.setLineDash([]);
+      c.setLineDash([3, 5]); c.lineWidth = 1; c.strokeStyle = 'rgba(20,20,20,0.14)'; c.stroke(); c.setLineDash([]);
     }
     c.globalAlpha = 1;
     if (this.o.guides) this._guides(c, k, placed);
@@ -337,7 +337,7 @@
       // thumbnails: a linked book is drawn in its link's colour (in / out / both), so the ends of the lines read
       if ((this.mini || W < 600) && nb && nb[i]) { c.fillStyle = nb[i] === 'out' ? OUT : nb[i] === 'in' ? IN : INK; rad = Math.max(rad, 1.8); }
       c.fill();
-      if (rad > 3.2 && !isDust) { c.lineWidth = 1; c.strokeStyle = 'rgba(236,232,222,0.55)'; c.stroke(); }
+      if (rad > 3.2 && !isDust) { c.lineWidth = 1; c.strokeStyle = 'rgba(20,20,20,0.55)'; c.stroke(); }
     }
     c.globalAlpha = 1;
 
@@ -450,11 +450,11 @@
       c.fillStyle = color; c.textAlign = 'center'; c.fillText(tl, x0, y0);
     };
     if (this.mini) {
-      if (focus >= 0 && W >= 180) labelNode(this, focus, 12, 700, INK, 'rgba(11,11,12,0.9)');   // thumbnails stay unlabelled
+      if (focus >= 0 && W >= 180) labelNode(this, focus, 12, 700, INK, 'rgba(247,245,240,0.9)');   // thumbnails stay unlabelled
       return;
     }
     if (focus >= 0) {
-      labelNode(this, focus, 19, 700, INK, 'rgba(11,11,12,0.92)');
+      labelNode(this, focus, 19, 700, INK, 'rgba(247,245,240,0.92)');
       if (ip > 0.6) {
         var list = [];
         for (var q in nb) list.push(+q);
@@ -463,11 +463,11 @@
         if (list.length > 40) list = list.slice(0, 30);   // big hubs: the 30 best-connected (hovered first)
         for (var li = 0; li < list.length; li++) {
           var kk = nb[list[li]];
-          labelNode(this, list[li], list[li] === hover ? 15 : 12.5, 600, kk === 'out' ? OUT : kk === 'in' ? IN : INK, 'rgba(11,11,12,0.88)');
+          labelNode(this, list[li], list[li] === hover ? 15 : 12.5, 600, kk === 'out' ? OUT : kk === 'in' ? IN : INK, 'rgba(247,245,240,0.88)');
         }
       }
     } else if (hover >= 0) {
-      labelNode(this, hover, 16, 700, INK, 'rgba(11,11,12,0.92)');
+      labelNode(this, hover, 16, 700, INK, 'rgba(247,245,240,0.92)');
     }
     // region names (zoomed out) — big regions first
     c.textAlign = 'center';
@@ -487,12 +487,12 @@
       var nm = R.name.replace(/^Around /, ''), tw2 = c.measureText(nm).width;   // the panel keeps "Around …"; the map just names the hub
       if (!tryPlace(sx - tw2 / 2 - 4, sy - fs, tw2 + 8, fs + 6)) continue;
       c.globalAlpha = (cont && focus >= 0 ? 0.55 : this.dust ? 0.9 : 1) * nameA;
-      if (!cont) { c.fillStyle = 'rgba(11,11,12,0.85)'; c.fillRect(sx - tw2 / 2 - 4, sy - fs + 1, tw2 + 8, fs + 4); }
-      if (cont) { c.lineJoin = 'round'; c.lineWidth = this.dust ? 5 : 4; c.strokeStyle = 'rgba(11,11,12,0.9)'; c.strokeText(nm, sx, sy); }
+      if (!cont) { c.fillStyle = 'rgba(247,245,240,0.85)'; c.fillRect(sx - tw2 / 2 - 4, sy - fs + 1, tw2 + 8, fs + 4); }
+      if (cont) { c.lineJoin = 'round'; c.lineWidth = this.dust ? 5 : 4; c.strokeStyle = 'rgba(247,245,240,0.9)'; c.strokeText(nm, sx, sy); }
       c.fillStyle = this.o.regionColor ? this.o.regionColor(R) : INK; c.fillText(nm, sx, sy);
       c.globalAlpha = 1;
       if (sr > 120) {
-        c.font = '10px ' + MONO; c.fillStyle = 'rgba(236,232,222,0.55)';
+        c.font = '10px ' + MONO; c.fillStyle = 'rgba(20,20,20,0.55)';
         var au = (R.authors || []).join(' · '); var aw = c.measureText(au).width;
         if (au && tryPlace(sx - aw / 2, sy + 4, aw, 12)) c.fillText(au, sx, sy + 14);
       }
@@ -504,7 +504,7 @@
         var ni = this.order[oi];
         if (this.deg[ni] < 3 && k < 1.6 && !this.o.labelTop) break;
         var before = placed.length;
-        labelNode(this, ni, k > 1.6 ? 13 : 12, 600, 'rgba(236,232,222,0.82)', 'rgba(11,11,12,0.85)', this.dust ? 24 : 0);
+        labelNode(this, ni, k > 1.6 ? 13 : 12, 600, 'rgba(20,20,20,0.82)', 'rgba(247,245,240,0.85)', this.dust ? 24 : 0);
         if (placed.length > before) shown++;
       }
     }
@@ -514,28 +514,28 @@
     var keep = function (x, y, w, h) { if (placed) placed.push([x, y, w, h]); };   // titles then avoid these
     var G = this.o.guides, self = this, ox = this.sx(0), oy = this.sy(0);
     c.save();
-    c.font = '10.5px ' + MONO; c.fillStyle = 'rgba(236,232,222,0.5)'; c.strokeStyle = 'rgba(236,232,222,0.16)'; c.lineWidth = 1;
+    c.font = '10.5px ' + MONO; c.fillStyle = 'rgba(20,20,20,0.5)'; c.strokeStyle = 'rgba(20,20,20,0.16)'; c.lineWidth = 1;
     if (G.rings) G.rings.forEach(function (R) {
       var r = R.r * k;
       c.setLineDash([3, 6]); c.beginPath(); c.arc(ox, oy, r, 0, 6.2832); c.stroke(); c.setLineDash([]);
-      if (r > 30) { c.textAlign = 'center'; c.fillStyle = 'rgba(11,11,12,0.9)'; var tw = c.measureText(R.t).width; c.fillRect(ox - tw / 2 - 4, oy - r - 8, tw + 8, 15); c.fillStyle = 'rgba(236,232,222,0.55)'; c.fillText(R.t, ox, oy - r + 3); }
+      if (r > 30) { c.textAlign = 'center'; c.fillStyle = 'rgba(247,245,240,0.9)'; var tw = c.measureText(R.t).width; c.fillRect(ox - tw / 2 - 4, oy - r - 8, tw + 8, 15); c.fillStyle = 'rgba(20,20,20,0.55)'; c.fillText(R.t, ox, oy - r + 3); }
     });
     var A = G.axes;
     if (A) {
       var X = function (x) { return self.sx(x); }, Y = function (y) { return self.sy(y); };
-      c.strokeStyle = 'rgba(236,232,222,0.45)'; c.lineWidth = 1.2;
+      c.strokeStyle = 'rgba(20,20,20,0.45)'; c.lineWidth = 1.2;
       c.beginPath(); c.moveTo(X(A.x0), Y(A.y0)); c.lineTo(X(A.x1), Y(A.y0)); c.moveTo(X(A.x0), Y(A.y0)); c.lineTo(X(A.x0), Y(A.y1)); c.stroke();
       if (A.grid) {   // binned chart: solid lines between the bins
-        c.strokeStyle = 'rgba(236,232,222,0.17)'; c.lineWidth = 1;
+        c.strokeStyle = 'rgba(20,20,20,0.17)'; c.lineWidth = 1;
         A.bx.forEach(function (x) { c.beginPath(); c.moveTo(X(x), Y(A.y0)); c.lineTo(X(x), Y(A.y1)); c.stroke(); });
         A.by.forEach(function (y) { c.beginPath(); c.moveTo(X(A.x0), Y(y)); c.lineTo(X(A.x1), Y(y)); c.stroke(); });
       } else {
-        c.strokeStyle = 'rgba(236,232,222,0.08)'; c.lineWidth = 1; c.setLineDash([3, 6]);
+        c.strokeStyle = 'rgba(20,20,20,0.08)'; c.lineWidth = 1; c.setLineDash([3, 6]);
         A.tx.forEach(function (t) { c.beginPath(); c.moveTo(X(t.x), Y(A.y0)); c.lineTo(X(t.x), Y(A.y1)); c.stroke(); });
         A.ty.forEach(function (t) { c.beginPath(); c.moveTo(X(A.x0), Y(t.y)); c.lineTo(X(A.x1), Y(t.y)); c.stroke(); });
         c.setLineDash([]);
       }
-      c.fillStyle = 'rgba(236,232,222,0.6)';
+      c.fillStyle = 'rgba(20,20,20,0.6)';
       // tick labels, skipping any that would collide with the previous one (narrow screens)
       var lastR = -1e9;
       c.textAlign = 'center'; A.tx.forEach(function (t) { var w = c.measureText(t.t).width, x = X(t.x); if (x - w / 2 < lastR + 6) return; c.fillText(t.t, x, Y(A.y0) + 16); keep(x - w / 2, Y(A.y0) + 6, w, 13); lastR = x + w / 2; });
@@ -551,9 +551,9 @@
         if (q.c) { al = q.c[1] === 'l' ? 'left' : 'right'; x = al === 'left' ? L : Rr; y = q.c[0] === 't' ? T - (small ? 30 : 26) : B + (small ? 60 : 64); }
         else { al = 'left'; x = X(q.x); y = Y(q.y); }
         c.textAlign = al;
-        c.font = (small ? 14 : 22) + 'px ' + SERIF; c.fillStyle = 'rgba(236,232,222,0.55)'; c.fillText(q.t, x, y);
+        c.font = (small ? 14 : 22) + 'px ' + SERIF; c.fillStyle = 'rgba(20,20,20,0.55)'; c.fillText(q.t, x, y);
         var cw = c.measureText(q.t).width, fs = small ? 14 : 22; keep(al === 'left' ? x : x - cw, y - fs, cw, fs + (small ? 4 : 18));
-        if (!small) { c.font = '10px ' + MONO; c.fillStyle = 'rgba(236,232,222,0.45)'; c.fillText(q.s, x, y + 15); }
+        if (!small) { c.font = '10px ' + MONO; c.fillStyle = 'rgba(20,20,20,0.45)'; c.fillText(q.s, x, y + 15); }
       });
     }
     c.restore();

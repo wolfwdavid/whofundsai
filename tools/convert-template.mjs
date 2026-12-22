@@ -20,7 +20,6 @@ const mixed = (s) => s.replace(/\{\{([\s\S]+?)\}\}/g, (_, e) => '{' + expr(e) + 
 function tag(name, rawAttrs) {
   const attrs = [...rawAttrs.matchAll(/([^\s=\/]+)(?:="([^"]*)")?/g)].map((m) => [m[1], m[2]]);
   const get = (k) => (attrs.find((a) => a[0] === k) || [])[1] || '';
-  if (name === 'chart-view') return '<Chart c={v.chart} />'; // the home page wall chart (src/Chart.svelte)
   if (name === 'sc-if') return '{#if ' + whole(get('value')) + '}';
   if (name === 'sc-for') { const out = '{#each arr(' + whole(get('list')) + ') as ' + get('as') + '}'; scope.push(get('as')); return out; }
 
@@ -52,7 +51,7 @@ const body = src.replace(/<(\/?)([a-zA-Z][\w-]*)([^<>]*)>|([^<]+)/g, (m, close, 
   if (close) {
     if (name === 'sc-if') return '{/if}';
     if (name === 'sc-for') { scope.pop(); return '{/each}'; }
-    return /^(input|br|img|hr|meta|link|chart-view)$/.test(name) ? '' : m; // void elements take no closing tag
+    return /^(input|br|img|hr|meta|link)$/.test(name) ? '' : m; // void elements take no closing tag
   }
   return tag(name, rawAttrs);
 });
@@ -62,7 +61,6 @@ const head = `<!-- Generated from tools/template.html by tools/convert-template.
 <script>
   import { onMount, flushSync } from 'svelte';
   import V from './V.svelte';
-  import Chart from './Chart.svelte';
   import { createApp } from './lib/app.js';
   import { U, S, hc, cx, arr, ref } from './lib/shim.js';
 
