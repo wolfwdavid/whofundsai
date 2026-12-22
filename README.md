@@ -21,6 +21,10 @@ The dataset is two hand-editable files:
 
 ## How it is built
 
-Svelte 5 + Vite. `tools/template.html` is the page markup; `tools/convert-template.mjs` generates `src/App.svelte` from it (do not edit the generated file). `src/lib/app.js` is the application logic, `src/lib/shim.js` connects it to Svelte, `src/Chart.svelte` is the home page chart, drawn as an octopus (funders in the body, one arm per part of the industry, companies along each arm from oldest at the root to newest at the tip), and `public/` holds the canvas engine for the sector map, loaded on demand. Colours are tokens in the `:root` rule of `src/app.css`. Internally the engine still calls organisations `books` and links `mentions`.
+Svelte 5 + Vite. `tools/template.html` is the page markup; `tools/convert-template.mjs` generates `src/App.svelte` from it (do not edit the generated file). `src/lib/app.js` is the application logic, `src/lib/shim.js` connects it to Svelte, `src/Chart.svelte` is the home page: a scrolling wall poster with four bands (products, models, compute, capital), one organisation per row on dotted timelines, over an engraved octopus, and `public/` holds the canvas engine for the sector map, loaded on demand. Colours are tokens in the `:root` rule of `src/app.css`. Internally the engine still calls organisations `books` and links `mentions`.
 
 Pushing to `main` deploys to GitHub Pages. `BASE_PATH` sets the site root (`/<repo>/` on Pages, `/` on a custom domain).
+
+## Artwork
+
+`public/octopus.png` is made from Comingio Merculiano's plate of *Octopus vulgaris* in G. Jatta, *I Cefalopodi viventi nel Golfo di Napoli* (1896), public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_Merculiano.jpg). `tools/art/engrave.py` converts the colour plate to the white stipple (`uv run --with pillow python tools/art/engrave.py <plate.jpg> public/octopus.png 1500`).
