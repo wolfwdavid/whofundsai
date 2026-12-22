@@ -1,0 +1,26 @@
+# WhoFundsAI
+
+A map of AI companies, the investors behind them, and the deals that tie them together. Every link is a dated deal with a public source.
+
+```
+npm install
+npm run dev      # builds the data + page, starts a local server
+npm run build    # production build in dist/
+```
+
+## Editing the data
+
+The dataset is two hand-editable files:
+
+- `data/orgs.json` — organisations: `id`, `name`, `kind` (`lab`, `app`, `infra`, `robotics`, `bigtech`, `investor`), `sector`, `founded`, `hq`, `blurb`, `url`.
+- `data/links.json` — deals: `from` (funder / acquirer / supplier / parent), `to`, `type` (`investment`, `acquisition`, `partnership`, `compute`, `spinout`), `date` (`YYYY-MM` or `YYYY`), optional `round` and `amount`, a one-sentence `note`, and the `source` URL that states the fact.
+
+`npm run build` turns them into what the site loads (`tools/build-data.mjs`: nodes, deals, monthly timeline, map layout) and refuses to build a deal without a source.
+
+`data/raw/` holds the research slices the dataset was first assembled from; `tools/merge-raw.mjs` re-merges them (plus `data/meta.json`, headquarters and founding years) and overwrites the two files above, so run it only if you edit the slices rather than the merged files. `data/RESEARCH-BRIEF.md` is the sourcing standard: announced or reported-as-closed deals only, each with a source that was opened and read.
+
+## How it is built
+
+Svelte 5 + Vite. `tools/template.html` is the page markup; `tools/convert-template.mjs` generates `src/App.svelte` from it (do not edit the generated file). `src/lib/app.js` is the application logic, `src/lib/shim.js` connects it to Svelte, and `public/` holds the canvas engines (home wall, map) loaded on demand. Internally the engine still calls organisations `books` and links `mentions`.
+
+Pushing to `main` deploys to GitHub Pages. `BASE_PATH` sets the site root (`/<repo>/` on Pages, `/` on a custom domain).

@@ -1,0 +1,700 @@
+[
+ {
+  "from": "nvidia",
+  "to": "openai",
+  "type": "investment",
+  "date": "2025-09",
+  "verdict": "OK",
+  "detail": "Supported: letter of intent, \"intends to invest up to $100 billion ... progressively as each gigawatt is deployed\" (22 Sep 2025). Intention only, not a completed investment; do not sum with the 2026-02 $30B edge.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "capitalg",
+  "to": "baseten",
+  "type": "investment",
+  "date": "2026-01",
+  "verdict": "OK",
+  "detail": "Supported: \"co-led by Institutional Venture Partners LP and CapitalG LP\", $300M at $5B.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "insight-partners",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2025-09",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "high-flyer",
+  "to": "deepseek",
+  "type": "spinout",
+  "date": "2023",
+  "verdict": "OK",
+  "detail": "Supported: High-Flyer said in 2023 it would create an independent research group, which became DeepSeek; Liang Wenfeng leads both. No month given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "iconiq",
+  "to": "glean",
+  "type": "investment",
+  "date": "2025-06",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "coatue",
+  "to": "supabase",
+  "type": "investment",
+  "date": "2025-10",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "radical-ventures",
+  "to": "world-labs",
+  "type": "investment",
+  "date": "2024-09",
+  "verdict": "MINOR",
+  "detail": "Source: \"The funding was co-led by Andreessen Horowitz, NEA and Radical Ventures\" and \"more than $230 million in total funding\". Radical co-led rather than led, and $230M is described as total funding, not explicitly one round.",
+  "corrected": {
+   "note": "Radical Ventures co-led World Labs' launch funding with Andreessen Horowitz and NEA (more than $230M total funding)."
+  },
+  "alt_source": null
+ },
+ {
+  "from": "meta",
+  "to": "scale-ai",
+  "type": "investment",
+  "date": "2024-05",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "sk-hynix",
+  "to": "etched",
+  "type": "investment",
+  "date": "2026-07",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "microsoft",
+  "to": "openai",
+  "type": "investment",
+  "date": "2019-07",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "gic",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2026-02",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "coatue",
+  "to": "replit",
+  "type": "investment",
+  "date": "2026-03",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "meituan",
+  "to": "zhipu-ai",
+  "type": "investment",
+  "date": "2023",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "tencent",
+  "to": "lovable",
+  "type": "investment",
+  "date": "2026-08",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "andreessen-horowitz",
+  "to": "harvey",
+  "type": "investment",
+  "date": "2025-12",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "sapphire-ventures",
+  "to": "harvey",
+  "type": "investment",
+  "date": "2026-09",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "atreides-management",
+  "to": "fireworks-ai",
+  "type": "investment",
+  "date": "2026-07",
+  "verdict": "OK",
+  "detail": "Supported: led by Atreides, Index Ventures and TCV; announced 16 Jul 2026. Cited site is a minor secondary outlet dated 2 Aug; a primary source exists.",
+  "corrected": null,
+  "alt_source": "https://www.businesswire.com/news/home/20260716264405/en/"
+ },
+ {
+  "from": "ivp",
+  "to": "glean",
+  "type": "investment",
+  "date": "2025-06",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "wellington-management",
+  "to": "scale-ai",
+  "type": "investment",
+  "date": "2024-05",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "orbis-investments",
+  "to": "nebius",
+  "type": "investment",
+  "date": "2024-12",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "openai",
+  "to": "coreweave",
+  "type": "investment",
+  "date": "2025-03",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "universal-music-group",
+  "to": "stability-ai",
+  "type": "investment",
+  "date": "2026-08",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "openai",
+  "to": "statsig",
+  "type": "acquisition",
+  "date": "2025-09",
+  "verdict": "OK",
+  "detail": "Supported: \"we're acquiring Statsig\" (2 Sep 2025); closing was subject to regulatory approval at the time of the source.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "sequoia-capital",
+  "to": "langchain",
+  "type": "investment",
+  "date": "2025-10",
+  "verdict": "OK",
+  "detail": "Supported: IVP led \"alongside existing investors Sequoia, Benchmark, and Amplify\"; $125M. \"Series B\" appears in the URL, not the body text.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "dragoneer",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2026-02",
+  "verdict": "MINOR",
+  "detail": "Source says the Series G was \"led by GIC and Coatue\" and co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ and MGX. Dragoneer co-led, it did not lead. Amount, round, valuation and month are right.",
+  "corrected": {
+   "note": "Dragoneer co-led Anthropic's Series G at a $380 billion valuation ($30B round total)."
+  },
+  "alt_source": null
+ },
+ {
+  "from": "andreessen-horowitz",
+  "to": "mistral-ai",
+  "type": "investment",
+  "date": "2024-06",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "jane-street",
+  "to": "etched",
+  "type": "investment",
+  "date": "2026-07",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "accel",
+  "to": "perplexity",
+  "type": "investment",
+  "date": "2025",
+  "verdict": "OK",
+  "detail": "Supported in passing: \"a previous $500 million round completed earlier this year at a $14 billion valuation and led by Accel\". The cited article is about a later, different round; no month given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "amazon",
+  "to": "anthropic",
+  "type": "compute",
+  "date": "2026-04",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "goldman-sachs",
+  "to": "harvey",
+  "type": "investment",
+  "date": "2026-09",
+  "verdict": "OK",
+  "detail": "Supported; the source names the entity as \"Goldman Sachs Alternatives\" (existing investor).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "runway",
+  "type": "investment",
+  "date": "2025-04",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "temasek",
+  "to": "celestial-ai",
+  "type": "investment",
+  "date": "2025-03",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nfdg",
+  "to": "safe-superintelligence",
+  "type": "investment",
+  "date": "2024-09",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "amd",
+  "to": "xai",
+  "type": "investment",
+  "date": "2024-12",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "premji-invest",
+  "to": "writer",
+  "type": "investment",
+  "date": "2024-11",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "tiger-global",
+  "to": "celestial-ai",
+  "type": "investment",
+  "date": "2025-03",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "hugging-face",
+  "type": "acquisition",
+  "date": "2026-09",
+  "verdict": "OK",
+  "detail": "Supported: Fortune (4 Sep 2026) says Nvidia \"agreed to acquire Hugging Face for $12.9 billion\". Agreement only; the page says nothing about closing or regulatory approval.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "safe-superintelligence",
+  "type": "partnership",
+  "date": "2026-07",
+  "verdict": "OK",
+  "detail": "Supported: long-term partnership, Vera Rubin access, \"undisclosed investment\"; $5B is Bloomberg's unconfirmed figure, as the note says.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "amazon",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2026-05",
+  "verdict": "OK",
+  "detail": "Supported: Series H \"includes $15 billion of previously committed investments from hyperscalers, including $5 billion from Amazon\". Because it is \"previously committed\", this is very likely the same $5B as the 2026-04 edge: showing both double-counts.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "amazon",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2026-04",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "google",
+  "to": "anthropic",
+  "type": "compute",
+  "date": "2026-04",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "openai",
+  "type": "compute",
+  "date": "2026-02",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "openai",
+  "type": "investment",
+  "date": "2026-02",
+  "verdict": "OK",
+  "detail": "Supported: \"$30 billion each from Nvidia and SoftBank\" in a $110B round. Source adds that the round was still open and part may be paid in services.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "softbank",
+  "to": "openai",
+  "type": "investment",
+  "date": "2026-02",
+  "verdict": "OK",
+  "detail": "Supported: \"$30 billion each from Nvidia and SoftBank\" in a $110B round (round still open at publication).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "groq",
+  "type": "partnership",
+  "date": "2025-12",
+  "verdict": "OK",
+  "detail": "Supported: non-exclusive licence, hires founder Jonathan Ross and president Sunny Madra; $20B is CNBC's report; Nvidia says it is not an acquisition.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "microsoft",
+  "to": "anthropic",
+  "type": "compute",
+  "date": "2025-11",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "microsoft",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2025-11",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "anthropic",
+  "type": "compute",
+  "date": "2025-11",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2025-11",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "google",
+  "to": "anthropic",
+  "type": "compute",
+  "date": "2025-10",
+  "verdict": "OK",
+  "detail": "Supported: up to one million TPUs, \"tens of billions of dollars\", \"well over a gigawatt of capacity online in 2026\".",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "openai",
+  "type": "compute",
+  "date": "2025-09",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "oracle",
+  "to": "openai",
+  "type": "compute",
+  "date": "2025-09",
+  "verdict": "OK",
+  "detail": "Supported: OpenAI confirmed an agreement to purchase $300B of computing infrastructure from Oracle over roughly five years; 4.5 GW.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "google",
+  "to": "windsurf",
+  "type": "partnership",
+  "date": "2025-07",
+  "verdict": "MINOR",
+  "detail": "Cited page (an article about Cognition buying Windsurf) supports the hires (CEO Varun Mohan, co-founder Douglas Chen, research leaders) and a \"$2.4 billion reverse-acquihire\", but says nothing about a licence, so the round label \"License and hire\" is not supported by this page. Reuters coverage (found by web search) confirms $2.4B in non-exclusive licence fees and no stake; figure is from unnamed sources.",
+  "corrected": {
+   "source": "https://www.aol.com/news/google-hires-windsurf-ceo-researchers-225455185.html"
+  },
+  "alt_source": "https://www.aol.com/news/google-hires-windsurf-ceo-researchers-225455185.html"
+ },
+ {
+  "from": "meta",
+  "to": "scale-ai",
+  "type": "investment",
+  "date": "2025-06",
+  "verdict": "OK",
+  "detail": "Supported: \"$14.3 billion\", \"49% stake ... but will not have any voting power\", Wang joins Meta. Same deal as the other 2025-06 Meta-Scale edge (duplicate).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "meta",
+  "to": "scale-ai",
+  "type": "investment",
+  "date": "2025-06",
+  "verdict": "OK",
+  "detail": "Supported: investment \"values Scale at over $29 billion\", Meta holds a minority, founder joins Meta. Same deal as the $14.3B edge (duplicate).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "openai",
+  "to": "io",
+  "type": "acquisition",
+  "date": "2025-05",
+  "verdict": "OK",
+  "detail": "Supported, with a caveat: $6.5B is the all-equity valuation (WSJ); the source says OpenAI pays about $5B because it already held 23%.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "safe-superintelligence",
+  "type": "investment",
+  "date": "2025-04",
+  "verdict": "OK",
+  "detail": "Supported as a report: $2B from investors including Alphabet and Nvidia, per Reuters; round led by Greenoaks. Nvidia's own amount is not given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "softbank",
+  "to": "openai",
+  "type": "investment",
+  "date": "2025-03",
+  "verdict": "OK",
+  "detail": "Supported: \"SoftBank is leading the round with $30 billion\", $40B at $300B. Source notes SoftBank's share could fall to $20B if OpenAI did not restructure by 31 Dec 2025.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "oracle",
+  "to": "openai",
+  "type": "partnership",
+  "date": "2025-01",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "softbank",
+  "to": "openai",
+  "type": "partnership",
+  "date": "2025-01",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "amazon",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2024-11",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "openai",
+  "type": "investment",
+  "date": "2024-10",
+  "verdict": "OK",
+  "detail": "Supported: $6.6B at $157B; Nvidia named as participant (investor names come from sources, not OpenAI's release).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "softbank",
+  "to": "openai",
+  "type": "investment",
+  "date": "2024-10",
+  "verdict": "OK",
+  "detail": "Supported: $6.6B at $157B; SoftBank named as participant (investor names come from sources, not OpenAI's release).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "microsoft",
+  "to": "inflection-ai",
+  "type": "partnership",
+  "date": "2024-03",
+  "verdict": "OK",
+  "detail": "Supported: about $650M ($620M non-exclusive licence + $30M), attributed to The Information; co-founders and much of staff hired. NOTE: this link appears twice in links.json (duplicate rows).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "microsoft",
+  "to": "inflection-ai",
+  "type": "partnership",
+  "date": "2024-03",
+  "verdict": "OK",
+  "detail": "Supported: about $650M ($620M non-exclusive licence + $30M), attributed to The Information; co-founders and much of staff hired. NOTE: this link appears twice in links.json (duplicate rows).",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "google",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2023-10",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "amazon",
+  "to": "anthropic",
+  "type": "investment",
+  "date": "2023-09",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "nvidia",
+  "to": "hugging-face",
+  "type": "investment",
+  "date": "2023-08",
+  "verdict": "OK",
+  "detail": "Source opened; it supports the relationship, direction, month and the amount/round given.",
+  "corrected": null,
+  "alt_source": null
+ },
+ {
+  "from": "microsoft",
+  "to": "inflection-ai",
+  "type": "investment",
+  "date": "2023-06",
+  "verdict": "MINOR",
+  "detail": "Source: \"$1.3 billion funding round led by Microsoft, Reid Hoffman, Bill Gates, Eric Schmidt and new investor Nvidia\". Microsoft was a lead, not just a participant; the $4B valuation is from an unnamed source.",
+  "corrected": {
+   "note": "Microsoft co-led Inflection AI's $1.3B round, reported to value it at $4 billion ($1.3B round total)."
+  },
+  "alt_source": null
+ }
+]

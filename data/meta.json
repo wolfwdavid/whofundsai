@@ -1,0 +1,1002 @@
+{
+ "1x": {
+  "hq": "Palo Alto, US",
+  "founded": 2014
+ },
+ "8vc": {
+  "hq": "Austin, US",
+  "founded": 2015
+ },
+ "abridge": {
+  "hq": null,
+  "founded": 2018
+ },
+ "accel": {
+  "hq": "Palo Alto, US",
+  "founded": 1983
+ },
+ "afw-partners": {
+  "hq": "Seoul, South Korea",
+  "founded": 2021
+ },
+ "aker": {
+  "hq": "Fornebu, Norway",
+  "founded": 1841
+ },
+ "aleph-alpha": {
+  "hq": "Heidelberg, Germany",
+  "founded": 2019
+ },
+ "alibaba": {
+  "hq": "Hangzhou, China",
+  "founded": 1999
+ },
+ "aligned-data-centers": {
+  "hq": "Plano, US",
+  "founded": 2013
+ },
+ "altimeter-capital": {
+  "hq": null,
+  "founded": 2008
+ },
+ "amazon": {
+  "hq": "Seattle, US",
+  "founded": 1994
+ },
+ "amd": {
+  "hq": "Santa Clara, US",
+  "founded": 1969
+ },
+ "amp": {
+  "hq": null,
+  "founded": null
+ },
+ "ampere-computing": {
+  "hq": "Santa Clara, US",
+  "founded": 2017
+ },
+ "andreessen-horowitz": {
+  "hq": "Menlo Park, US",
+  "founded": 2009
+ },
+ "anduril": {
+  "hq": "Costa Mesa, US",
+  "founded": 2017
+ },
+ "anthropic": {
+  "hq": "San Francisco, US",
+  "founded": 2021
+ },
+ "anysphere": {
+  "hq": "San Francisco, US",
+  "founded": 2022
+ },
+ "apptronik": {
+  "hq": "Austin, US",
+  "founded": 2016
+ },
+ "aramco-ventures": {
+  "hq": "Dhahran, Saudi Arabia",
+  "founded": 2012
+ },
+ "arm": {
+  "hq": "Cambridge, UK",
+  "founded": 1990
+ },
+ "asml": {
+  "hq": "Veldhoven, Netherlands",
+  "founded": 1984
+ },
+ "assured-robot-intelligence": {
+  "hq": "San Diego, US",
+  "founded": null
+ },
+ "atreides-management": {
+  "hq": "Boston, US",
+  "founded": 2019
+ },
+ "autodesk": {
+  "hq": "San Francisco, US",
+  "founded": 1982
+ },
+ "avenir": {
+  "hq": "New York, US",
+  "founded": 2017
+ },
+ "b-capital": {
+  "hq": "Manhattan Beach, US",
+  "founded": 2015
+ },
+ "bain-capital-ventures": {
+  "hq": null,
+  "founded": 2001
+ },
+ "balderton-capital": {
+  "hq": "London, UK",
+  "founded": 2000
+ },
+ "baseten": {
+  "hq": "San Francisco, US",
+  "founded": 2019
+ },
+ "battery-ventures": {
+  "hq": "Boston, US",
+  "founded": 1983
+ },
+ "benchmark": {
+  "hq": "San Francisco, US",
+  "founded": 1995
+ },
+ "bessemer-venture-partners": {
+  "hq": "San Francisco, US",
+  "founded": 1911
+ },
+ "bezos-expeditions": {
+  "hq": "Mercer Island, US",
+  "founded": 2005
+ },
+ "black-forest-labs": {
+  "hq": "Freiburg, Germany",
+  "founded": 2024
+ },
+ "blackrock": {
+  "hq": "New York, US",
+  "founded": 1988
+ },
+ "bond": {
+  "hq": "San Francisco, US",
+  "founded": 2018
+ },
+ "bosch-ventures": {
+  "hq": "Stuttgart, Germany",
+  "founded": 2007
+ },
+ "bpifrance": {
+  "hq": "Maisons-Alfort, France",
+  "founded": 2012
+ },
+ "broadcom": {
+  "hq": "Palo Alto, US",
+  "founded": 1961
+ },
+ "brookfield": {
+  "hq": "New York, US",
+  "founded": null
+ },
+ "bun": {
+  "hq": "San Francisco, US",
+  "founded": 2021
+ },
+ "cambium-capital": {
+  "hq": null,
+  "founded": 2018
+ },
+ "capitalg": {
+  "hq": "San Francisco, US",
+  "founded": 2013
+ },
+ "celestial-ai": {
+  "hq": "Santa Clara, US",
+  "founded": 2020
+ },
+ "cerebras": {
+  "hq": "Sunnyvale, US",
+  "founded": 2015
+ },
+ "character-ai": {
+  "hq": "Menlo Park, US",
+  "founded": 2021
+ },
+ "cisco": {
+  "hq": "San Jose, US",
+  "founded": 1984
+ },
+ "clay": {
+  "hq": "New York, US",
+  "founded": 2017
+ },
+ "cloudflare": {
+  "hq": "San Francisco, US",
+  "founded": 2009
+ },
+ "coatue": {
+  "hq": "New York, US",
+  "founded": 1999
+ },
+ "cognition": {
+  "hq": "San Francisco, US",
+  "founded": 2023
+ },
+ "cohere": {
+  "hq": "Toronto, Canada",
+  "founded": 2019
+ },
+ "conviction": {
+  "hq": "San Francisco, US",
+  "founded": 2022
+ },
+ "coreweave": {
+  "hq": "Livingston, US",
+  "founded": 2017
+ },
+ "craft-ventures": {
+  "hq": "San Francisco, US",
+  "founded": 2017
+ },
+ "creandum": {
+  "hq": "Stockholm, Sweden",
+  "founded": 2003
+ },
+ "crusoe": {
+  "hq": "Denver, US",
+  "founded": 2018
+ },
+ "crv": {
+  "hq": "Palo Alto, US",
+  "founded": 1970
+ },
+ "d-e-shaw-ventures": {
+  "hq": "New York, US",
+  "founded": null
+ },
+ "d1-capital-partners": {
+  "hq": "New York, US",
+  "founded": 2018
+ },
+ "databricks": {
+  "hq": "San Francisco, US",
+  "founded": 2013
+ },
+ "decagon": {
+  "hq": "San Francisco, US",
+  "founded": 2023
+ },
+ "deepseek": {
+  "hq": "Hangzhou, China",
+  "founded": 2023
+ },
+ "dell": {
+  "hq": "Round Rock, US",
+  "founded": 1984
+ },
+ "diffusion": {
+  "hq": null,
+  "founded": null
+ },
+ "disruptive": {
+  "hq": "Dallas, US",
+  "founded": 2012
+ },
+ "dragoneer": {
+  "hq": "San Francisco, US",
+  "founded": 2012
+ },
+ "dst-global": {
+  "hq": null,
+  "founded": 2009
+ },
+ "eclipse": {
+  "hq": "Palo Alto, US",
+  "founded": 2015
+ },
+ "electronic-arts": {
+  "hq": "Redwood City, US",
+  "founded": 1982
+ },
+ "elevenlabs": {
+  "hq": "London, UK",
+  "founded": 2022
+ },
+ "ellerston-capital": {
+  "hq": "Sydney, Australia",
+  "founded": null
+ },
+ "eqt": {
+  "hq": "Stockholm, Sweden",
+  "founded": 1994
+ },
+ "etched": {
+  "hq": "San Jose, US",
+  "founded": 2022
+ },
+ "evantic": {
+  "hq": "London, UK",
+  "founded": 2025
+ },
+ "felicis": {
+  "hq": "Menlo Park, US",
+  "founded": 2006
+ },
+ "fidelity": {
+  "hq": "Boston, US",
+  "founded": 1946
+ },
+ "figma": {
+  "hq": "San Francisco, US",
+  "founded": 2012
+ },
+ "figure-ai": {
+  "hq": "San Jose, US",
+  "founded": 2022
+ },
+ "fireworks-ai": {
+  "hq": "Redwood City, US",
+  "founded": 2022
+ },
+ "firmus": {
+  "hq": null,
+  "founded": 2019
+ },
+ "fluidstack": {
+  "hq": "London, UK",
+  "founded": 2017
+ },
+ "founders-fund": {
+  "hq": "San Francisco, US",
+  "founded": 2005
+ },
+ "g42": {
+  "hq": "Abu Dhabi, UAE",
+  "founded": 2018
+ },
+ "general-atlantic": {
+  "hq": "New York, US",
+  "founded": 1980
+ },
+ "general-catalyst": {
+  "hq": "Cambridge, US",
+  "founded": 2000
+ },
+ "georgian": {
+  "hq": "Toronto, Canada",
+  "founded": 2008
+ },
+ "gic": {
+  "hq": "Singapore, Singapore",
+  "founded": 1981
+ },
+ "glean": {
+  "hq": "Palo Alto, US",
+  "founded": 2019
+ },
+ "goldman-sachs": {
+  "hq": "New York, US",
+  "founded": 1869
+ },
+ "google": {
+  "hq": "Mountain View, US",
+  "founded": 1998
+ },
+ "google-deepmind": {
+  "hq": "London, UK",
+  "founded": 2010
+ },
+ "greenoaks": {
+  "hq": "San Francisco, US",
+  "founded": 2012
+ },
+ "greycroft": {
+  "hq": "New York, US",
+  "founded": 2006
+ },
+ "groq": {
+  "hq": "Mountain View, US",
+  "founded": 2016
+ },
+ "gv": {
+  "hq": "Mountain View, US",
+  "founded": 2009
+ },
+ "harvey": {
+  "hq": "San Francisco, US",
+  "founded": 2022
+ },
+ "helsing": {
+  "hq": "Munich, Germany",
+  "founded": 2021
+ },
+ "heygen": {
+  "hq": "Los Angeles, US",
+  "founded": 2020
+ },
+ "high-flyer": {
+  "hq": "Hangzhou, China",
+  "founded": 2016
+ },
+ "hippocratic-ai": {
+  "hq": "Palo Alto, US",
+  "founded": 2023
+ },
+ "hongshan": {
+  "hq": null,
+  "founded": 2005
+ },
+ "hugging-face": {
+  "hq": "New York, US",
+  "founded": 2016
+ },
+ "humain": {
+  "hq": "Riyadh, Saudi Arabia",
+  "founded": 2025
+ },
+ "hyundai-motor-group": {
+  "hq": "Seoul, South Korea",
+  "founded": 1998
+ },
+ "iconiq": {
+  "hq": "San Francisco, US",
+  "founded": 2011
+ },
+ "idg-capital": {
+  "hq": "Hong Kong, China",
+  "founded": 1993
+ },
+ "index-ventures": {
+  "hq": "London, UK",
+  "founded": 1996
+ },
+ "inflection-ai": {
+  "hq": "Palo Alto, US",
+  "founded": 2022
+ },
+ "inovia-capital": {
+  "hq": "Montreal, Canada",
+  "founded": 2007
+ },
+ "insight-partners": {
+  "hq": "New York, US",
+  "founded": 1995
+ },
+ "intel": {
+  "hq": "Santa Clara, US",
+  "founded": 1968
+ },
+ "intel-capital": {
+  "hq": "Santa Clara, US",
+  "founded": 1991
+ },
+ "io": {
+  "hq": "San Francisco, US",
+  "founded": 2024
+ },
+ "iren": {
+  "hq": "Sydney, Australia",
+  "founded": 2018
+ },
+ "isomorphic-labs": {
+  "hq": "London, UK",
+  "founded": 2021
+ },
+ "ivp": {
+  "hq": "Menlo Park, US",
+  "founded": 1980
+ },
+ "jane-street": {
+  "hq": "New York, US",
+  "founded": null
+ },
+ "jp-morgan-asset-management": {
+  "hq": "New York, US",
+  "founded": null
+ },
+ "khosla-ventures": {
+  "hq": "Menlo Park, US",
+  "founded": 2004
+ },
+ "kingdom-holding": {
+  "hq": "Riyadh, Saudi Arabia",
+  "founded": 1980
+ },
+ "kleiner-perkins": {
+  "hq": "Menlo Park, US",
+  "founded": 1972
+ },
+ "l3harris": {
+  "hq": "Melbourne, US",
+  "founded": 2019
+ },
+ "lambda": {
+  "hq": "San Jose, US",
+  "founded": 2012
+ },
+ "langchain": {
+  "hq": "San Francisco, US",
+  "founded": 2022
+ },
+ "lightmatter": {
+  "hq": "Mountain View, US",
+  "founded": 2017
+ },
+ "lightspeed-venture-partners": {
+  "hq": "Menlo Park, US",
+  "founded": 2000
+ },
+ "liquid-ai": {
+  "hq": "Cambridge, US",
+  "founded": 2023
+ },
+ "lovable": {
+  "hq": "Stockholm, Sweden",
+  "founded": 2023
+ },
+ "luma-ai": {
+  "hq": "Redwood City, US",
+  "founded": 2021
+ },
+ "lux-capital": {
+  "hq": "New York, US",
+  "founded": 2000
+ },
+ "macquarie-capital": {
+  "hq": "Sydney, Australia",
+  "founded": null
+ },
+ "magic": {
+  "hq": "San Francisco, US",
+  "founded": 2022
+ },
+ "marvell": {
+  "hq": "Santa Clara, US",
+  "founded": 1995
+ },
+ "meituan": {
+  "hq": "Beijing, China",
+  "founded": 2010
+ },
+ "menlo-ventures": {
+  "hq": "Menlo Park, US",
+  "founded": 1976
+ },
+ "mercor": {
+  "hq": "San Francisco, US",
+  "founded": 2023
+ },
+ "meritech-capital": {
+  "hq": "Palo Alto, US",
+  "founded": 1999
+ },
+ "meta": {
+  "hq": "Menlo Park, US",
+  "founded": 2004
+ },
+ "mgx": {
+  "hq": "Abu Dhabi, UAE",
+  "founded": 2024
+ },
+ "micron": {
+  "hq": "Boise, US",
+  "founded": 1978
+ },
+ "microsoft": {
+  "hq": "Redmond, US",
+  "founded": 1975
+ },
+ "midjourney": {
+  "hq": "San Francisco, US",
+  "founded": 2021
+ },
+ "mistral-ai": {
+  "hq": "Paris, France",
+  "founded": 2023
+ },
+ "modal": {
+  "hq": "New York, US",
+  "founded": 2021
+ },
+ "moonshot-ai": {
+  "hq": "Beijing, China",
+  "founded": 2023
+ },
+ "mosaicml": {
+  "hq": "San Francisco, US",
+  "founded": 2021
+ },
+ "mubadala-capital": {
+  "hq": "Abu Dhabi, UAE",
+  "founded": 2011
+ },
+ "mufg": {
+  "hq": "Tokyo, Japan",
+  "founded": 2005
+ },
+ "n8n": {
+  "hq": "Berlin, Germany",
+  "founded": 2019
+ },
+ "nea": {
+  "hq": null,
+  "founded": 1977
+ },
+ "nebius": {
+  "hq": "Amsterdam, Netherlands",
+  "founded": null
+ },
+ "neon": {
+  "hq": "San Francisco, US",
+  "founded": 2021
+ },
+ "nfdg": {
+  "hq": "San Francisco, US",
+  "founded": 2023
+ },
+ "nokia": {
+  "hq": "Espoo, Finland",
+  "founded": 1865
+ },
+ "notion": {
+  "hq": "San Francisco, US",
+  "founded": 2013
+ },
+ "nscale": {
+  "hq": "London, UK",
+  "founded": 2024
+ },
+ "nvidia": {
+  "hq": "Santa Clara, US",
+  "founded": 1993
+ },
+ "ontario-teachers": {
+  "hq": "Toronto, Canada",
+  "founded": 1990
+ },
+ "openai": {
+  "hq": "San Francisco, US",
+  "founded": 2015
+ },
+ "openevidence": {
+  "hq": "Miami, US",
+  "founded": 2022
+ },
+ "oracle": {
+  "hq": "Austin, US",
+  "founded": 1977
+ },
+ "orbis-investments": {
+  "hq": "Hamilton, Bermuda",
+  "founded": 1989
+ },
+ "parkway-venture-capital": {
+  "hq": "New York, US",
+  "founded": null
+ },
+ "peak-xv": {
+  "hq": "Bengaluru, India",
+  "founded": 2006
+ },
+ "periodic-labs": {
+  "hq": null,
+  "founded": 2025
+ },
+ "perplexity": {
+  "hq": "San Francisco, US",
+  "founded": 2022
+ },
+ "physical-intelligence": {
+  "hq": "San Francisco, US",
+  "founded": 2024
+ },
+ "pika": {
+  "hq": "Palo Alto, US",
+  "founded": 2023
+ },
+ "pinecone": {
+  "hq": "New York, US",
+  "founded": 2019
+ },
+ "pollen-robotics": {
+  "hq": "Bordeaux, France",
+  "founded": 2016
+ },
+ "poolside": {
+  "hq": null,
+  "founded": 2023
+ },
+ "premji-invest": {
+  "hq": "Bengaluru, India",
+  "founded": 2006
+ },
+ "prima-materia": {
+  "hq": "Stockholm, Sweden",
+  "founded": 2021
+ },
+ "prosperity7": {
+  "hq": "Dhahran, Saudi Arabia",
+  "founded": 2019
+ },
+ "prysm-capital": {
+  "hq": null,
+  "founded": 2019
+ },
+ "psp-investments": {
+  "hq": "Ottawa, Canada",
+  "founded": 1999
+ },
+ "public-investment-fund": {
+  "hq": "Riyadh, Saudi Arabia",
+  "founded": 1971
+ },
+ "qatar-investment-authority": {
+  "hq": "Doha, Qatar",
+  "founded": 2005
+ },
+ "radical-ventures": {
+  "hq": "Toronto, Canada",
+  "founded": 2017
+ },
+ "redpoint": {
+  "hq": "Menlo Park, US",
+  "founded": 1999
+ },
+ "reflection-ai": {
+  "hq": "New York, US",
+  "founded": 2024
+ },
+ "replicate": {
+  "hq": "San Francisco, US",
+  "founded": 2019
+ },
+ "replit": {
+  "hq": "Foster City, US",
+  "founded": 2016
+ },
+ "ribbit-capital": {
+  "hq": "Palo Alto, US",
+  "founded": 2012
+ },
+ "runway": {
+  "hq": "New York, US",
+  "founded": 2018
+ },
+ "saab": {
+  "hq": "Stockholm, Sweden",
+  "founded": 1937
+ },
+ "safe-superintelligence": {
+  "hq": "Palo Alto, US",
+  "founded": 2024
+ },
+ "sakana-ai": {
+  "hq": "Tokyo, Japan",
+  "founded": 2023
+ },
+ "salesforce-ventures": {
+  "hq": "San Francisco, US",
+  "founded": 2009
+ },
+ "sambanova": {
+  "hq": "San Jose, US",
+  "founded": 2017
+ },
+ "samsung": {
+  "hq": "Suwon, South Korea",
+  "founded": 1969
+ },
+ "samsung-next": {
+  "hq": "Mountain View, US",
+  "founded": null
+ },
+ "samsung-securities": {
+  "hq": "Seoul, South Korea",
+  "founded": 1982
+ },
+ "sap": {
+  "hq": "Walldorf, Germany",
+  "founded": 1972
+ },
+ "sapphire-ventures": {
+  "hq": null,
+  "founded": null
+ },
+ "scale-ai": {
+  "hq": "San Francisco, US",
+  "founded": 2016
+ },
+ "schwarz-group": {
+  "hq": "Neckarsulm, Germany",
+  "founded": 1930
+ },
+ "sequoia-capital": {
+  "hq": "Menlo Park, US",
+  "founded": 1972
+ },
+ "shield-ai": {
+  "hq": "San Diego, US",
+  "founded": 2015
+ },
+ "sierra": {
+  "hq": "San Francisco, US",
+  "founded": 2023
+ },
+ "sk-hynix": {
+  "hq": "Icheon, South Korea",
+  "founded": 1983
+ },
+ "skild-ai": {
+  "hq": "Pittsburgh, US",
+  "founded": 2023
+ },
+ "snowflake": {
+  "hq": "Menlo Park, US",
+  "founded": 2012
+ },
+ "softbank": {
+  "hq": "Tokyo, Japan",
+  "founded": 1981
+ },
+ "spacex": {
+  "hq": "Starbase, US",
+  "founded": 2002
+ },
+ "spark-capital": {
+  "hq": null,
+  "founded": 2005
+ },
+ "stability-ai": {
+  "hq": "London, UK",
+  "founded": 2019
+ },
+ "stargate-project": {
+  "hq": null,
+  "founded": 2025
+ },
+ "statsig": {
+  "hq": "Bellevue, US",
+  "founded": 2021
+ },
+ "suno": {
+  "hq": "Cambridge, US",
+  "founded": 2022
+ },
+ "supabase": {
+  "hq": null,
+  "founded": 2020
+ },
+ "sv-angel": {
+  "hq": "San Francisco, US",
+  "founded": 2009
+ },
+ "synthesia": {
+  "hq": "London, UK",
+  "founded": 2017
+ },
+ "t-capital": {
+  "hq": null,
+  "founded": null
+ },
+ "t-rowe-price": {
+  "hq": "Baltimore, US",
+  "founded": 1937
+ },
+ "tabular": {
+  "hq": "San Jose, US",
+  "founded": 2021
+ },
+ "tcv": {
+  "hq": "Menlo Park, US",
+  "founded": 1995
+ },
+ "temasek": {
+  "hq": "Singapore, Singapore",
+  "founded": 1974
+ },
+ "tencent": {
+  "hq": "Shenzhen, China",
+  "founded": 1998
+ },
+ "tenstorrent": {
+  "hq": "Santa Clara, US",
+  "founded": 2016
+ },
+ "thinking-machines-lab": {
+  "hq": "San Francisco, US",
+  "founded": 2025
+ },
+ "thrive-capital": {
+  "hq": "New York, US",
+  "founded": 2009
+ },
+ "tiger-global": {
+  "hq": "New York, US",
+  "founded": 2001
+ },
+ "together-ai": {
+  "hq": "San Francisco, US",
+  "founded": 2022
+ },
+ "tpg": {
+  "hq": "Fort Worth, US",
+  "founded": 1992
+ },
+ "tsmc": {
+  "hq": "Hsinchu, Taiwan",
+  "founded": 1987
+ },
+ "twg-global": {
+  "hq": null,
+  "founded": 2024
+ },
+ "uber": {
+  "hq": "San Francisco, US",
+  "founded": 2009
+ },
+ "universal-music-group": {
+  "hq": "Hilversum, Netherlands",
+  "founded": 1934
+ },
+ "valor-equity-partners": {
+  "hq": "Chicago, US",
+  "founded": null
+ },
+ "vercel": {
+  "hq": "San Francisco, US",
+  "founded": 2015
+ },
+ "vista-equity-partners": {
+  "hq": "Austin, US",
+  "founded": 2000
+ },
+ "vy-capital": {
+  "hq": "Dubai, UAE",
+  "founded": 2013
+ },
+ "warner-music-group": {
+  "hq": "New York, US",
+  "founded": 1958
+ },
+ "waymo": {
+  "hq": "Mountain View, US",
+  "founded": 2009
+ },
+ "wayve": {
+  "hq": "London, UK",
+  "founded": 2017
+ },
+ "weaviate": {
+  "hq": "Amsterdam, Netherlands",
+  "founded": 2019
+ },
+ "weights-and-biases": {
+  "hq": "San Francisco, US",
+  "founded": 2017
+ },
+ "wellington-management": {
+  "hq": "Boston, US",
+  "founded": null
+ },
+ "windsurf": {
+  "hq": "Mountain View, US",
+  "founded": 2021
+ },
+ "world-labs": {
+  "hq": "San Francisco, US",
+  "founded": 2024
+ },
+ "wpp": {
+  "hq": "London, UK",
+  "founded": 1985
+ },
+ "writer": {
+  "hq": "San Francisco, US",
+  "founded": 2020
+ },
+ "x": {
+  "hq": "Bastrop, US",
+  "founded": 2006
+ },
+ "xai": {
+  "hq": "Austin, US",
+  "founded": 2023
+ },
+ "y-combinator": {
+  "hq": "San Francisco, US",
+  "founded": 2005
+ },
+ "zhipu-ai": {
+  "hq": "Beijing, China",
+  "founded": 2019
+ },
+ "zt-systems": {
+  "hq": "Secaucus, US",
+  "founded": 1994
+ }
+}

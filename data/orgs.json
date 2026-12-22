@@ -1,0 +1,2502 @@
+[
+ {
+  "id": "1x",
+  "name": "1X",
+  "kind": "robotics",
+  "sector": "Robotics",
+  "founded": 2014,
+  "hq": "Palo Alto, US",
+  "blurb": "Develops humanoid robots.",
+  "url": null
+ },
+ {
+  "id": "8vc",
+  "name": "8VC",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2015,
+  "hq": "Austin, US",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "abridge",
+  "name": "Abridge",
+  "kind": "app",
+  "sector": "Healthcare",
+  "founded": 2018,
+  "hq": null,
+  "blurb": "Makes AI that turns doctor-patient conversations into clinical notes.",
+  "url": "https://abridge.com"
+ },
+ {
+  "id": "accel",
+  "name": "Accel",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1983,
+  "hq": "Palo Alto, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.accel.com"
+ },
+ {
+  "id": "afw-partners",
+  "name": "AFW Partners",
+  "kind": "investor",
+  "sector": "Private equity",
+  "founded": 2021,
+  "hq": "Seoul, South Korea",
+  "blurb": "South Korean investment firm.",
+  "url": null
+ },
+ {
+  "id": "aker",
+  "name": "Aker",
+  "kind": "investor",
+  "sector": "Industrial holding",
+  "founded": 1841,
+  "hq": "Fornebu, Norway",
+  "blurb": "Norwegian industrial investment company.",
+  "url": "https://www.akerasa.com"
+ },
+ {
+  "id": "aleph-alpha",
+  "name": "Aleph Alpha",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2019,
+  "hq": "Heidelberg, Germany",
+  "blurb": "German AI company that moved from building language models to business AI; Cohere agreed to buy it in 2026.",
+  "url": "https://aleph-alpha.com"
+ },
+ {
+  "id": "alibaba",
+  "name": "Alibaba",
+  "kind": "bigtech",
+  "sector": "Cloud & compute",
+  "founded": 1999,
+  "hq": "Hangzhou, China",
+  "blurb": "Chinese e-commerce and cloud group that builds the Qwen models and backs Chinese AI startups.",
+  "url": "https://www.alibabagroup.com"
+ },
+ {
+  "id": "aligned-data-centers",
+  "name": "Aligned Data Centers",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2013,
+  "hq": "Plano, US",
+  "blurb": "Develops and operates data-centre campuses.",
+  "url": "https://aligneddc.com"
+ },
+ {
+  "id": "altimeter-capital",
+  "name": "Altimeter Capital",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": 2008,
+  "hq": null,
+  "blurb": "Technology investment firm.",
+  "url": null
+ },
+ {
+  "id": "amazon",
+  "name": "Amazon",
+  "kind": "bigtech",
+  "sector": "Cloud & compute",
+  "founded": 1994,
+  "hq": "Seattle, US",
+  "blurb": "Runs Amazon Web Services and designs its own Trainium AI chips.",
+  "url": "https://www.amazon.com"
+ },
+ {
+  "id": "amd",
+  "name": "AMD",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1969,
+  "hq": "Santa Clara, US",
+  "blurb": "Designs CPUs and Instinct GPUs sold to cloud providers and AI labs.",
+  "url": "https://www.amd.com"
+ },
+ {
+  "id": "amp",
+  "name": "AMP",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": null,
+  "hq": null,
+  "blurb": "Investment firm of Anjney Midha.",
+  "url": null
+ },
+ {
+  "id": "ampere-computing",
+  "name": "Ampere Computing",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2017,
+  "hq": "Santa Clara, US",
+  "blurb": "Designs Arm-based server processors for data centres.",
+  "url": "https://amperecomputing.com"
+ },
+ {
+  "id": "andreessen-horowitz",
+  "name": "Andreessen Horowitz",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2009,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://a16z.com"
+ },
+ {
+  "id": "anduril",
+  "name": "Anduril",
+  "kind": "robotics",
+  "sector": "Defence",
+  "founded": 2017,
+  "hq": "Costa Mesa, US",
+  "blurb": "Builds autonomous defence systems and the software that runs them.",
+  "url": null
+ },
+ {
+  "id": "anthropic",
+  "name": "Anthropic",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2021,
+  "hq": "San Francisco, US",
+  "blurb": "Develops the Claude family of AI models with a focus on safety.",
+  "url": "https://www.anthropic.com"
+ },
+ {
+  "id": "anysphere",
+  "name": "Anysphere",
+  "kind": "app",
+  "sector": "Coding",
+  "founded": 2022,
+  "hq": "San Francisco, US",
+  "blurb": "Maker of the Cursor AI code editor.",
+  "url": "https://cursor.com"
+ },
+ {
+  "id": "apptronik",
+  "name": "Apptronik",
+  "kind": "robotics",
+  "sector": "Robotics",
+  "founded": 2016,
+  "hq": "Austin, US",
+  "blurb": "Builds the Apollo humanoid robot.",
+  "url": null
+ },
+ {
+  "id": "aramco-ventures",
+  "name": "Aramco Ventures",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": 2012,
+  "hq": "Dhahran, Saudi Arabia",
+  "blurb": "Venture capital arm of Saudi Aramco.",
+  "url": "https://aramcoventures.com"
+ },
+ {
+  "id": "arm",
+  "name": "Arm",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1990,
+  "hq": "Cambridge, UK",
+  "blurb": "Designs processor architectures licensed across the chip industry and now its own data-centre CPU.",
+  "url": "https://www.arm.com"
+ },
+ {
+  "id": "asml",
+  "name": "ASML",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1984,
+  "hq": "Veldhoven, Netherlands",
+  "blurb": "Makes the lithography machines used to manufacture advanced chips.",
+  "url": "https://www.asml.com"
+ },
+ {
+  "id": "assured-robot-intelligence",
+  "name": "Assured Robot Intelligence",
+  "kind": "robotics",
+  "sector": "Robotics",
+  "founded": null,
+  "hq": "San Diego, US",
+  "blurb": "Startup building foundation models for humanoid robots, bought by Meta in 2026.",
+  "url": null
+ },
+ {
+  "id": "atreides-management",
+  "name": "Atreides Management",
+  "kind": "investor",
+  "sector": "Hedge fund",
+  "founded": 2019,
+  "hq": "Boston, US",
+  "blurb": "Technology-focused investment firm.",
+  "url": null
+ },
+ {
+  "id": "autodesk",
+  "name": "Autodesk",
+  "kind": "bigtech",
+  "sector": "Enterprise",
+  "founded": 1982,
+  "hq": "San Francisco, US",
+  "blurb": "Design and engineering software company.",
+  "url": "https://www.autodesk.com"
+ },
+ {
+  "id": "avenir",
+  "name": "Avenir",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2017,
+  "hq": "New York, US",
+  "blurb": "Growth investment firm.",
+  "url": null
+ },
+ {
+  "id": "b-capital",
+  "name": "B Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2015,
+  "hq": "Manhattan Beach, US",
+  "blurb": "Venture and growth investment firm.",
+  "url": null
+ },
+ {
+  "id": "bain-capital-ventures",
+  "name": "Bain Capital Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2001,
+  "hq": null,
+  "blurb": "Venture capital arm of Bain Capital.",
+  "url": "https://baincapitalventures.com"
+ },
+ {
+  "id": "balderton-capital",
+  "name": "Balderton Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2000,
+  "hq": "London, UK",
+  "blurb": "European venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "baseten",
+  "name": "Baseten",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2019,
+  "hq": "San Francisco, US",
+  "blurb": "Provides infrastructure for deploying AI models for inference.",
+  "url": "https://www.baseten.co"
+ },
+ {
+  "id": "battery-ventures",
+  "name": "Battery Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1983,
+  "hq": "Boston, US",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "benchmark",
+  "name": "Benchmark",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1995,
+  "hq": "San Francisco, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.benchmark.com"
+ },
+ {
+  "id": "bessemer-venture-partners",
+  "name": "Bessemer Venture Partners",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1911,
+  "hq": "San Francisco, US",
+  "blurb": "Venture firm.",
+  "url": "https://www.bvp.com"
+ },
+ {
+  "id": "bezos-expeditions",
+  "name": "Bezos Expeditions",
+  "kind": "investor",
+  "sector": "Family office",
+  "founded": 2005,
+  "hq": "Mercer Island, US",
+  "blurb": "Jeff Bezos's personal investment firm.",
+  "url": null
+ },
+ {
+  "id": "black-forest-labs",
+  "name": "Black Forest Labs",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2024,
+  "hq": "Freiburg, Germany",
+  "blurb": "Develops the FLUX image-generation models.",
+  "url": "https://bfl.ai"
+ },
+ {
+  "id": "blackrock",
+  "name": "BlackRock",
+  "kind": "investor",
+  "sector": "Asset management",
+  "founded": 1988,
+  "hq": "New York, US",
+  "blurb": "Asset manager that also owns Global Infrastructure Partners.",
+  "url": "https://www.blackrock.com"
+ },
+ {
+  "id": "bond",
+  "name": "BOND",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2018,
+  "hq": "San Francisco, US",
+  "blurb": "Growth-stage technology investment firm.",
+  "url": null
+ },
+ {
+  "id": "bosch-ventures",
+  "name": "Bosch Ventures",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": 2007,
+  "hq": "Stuttgart, Germany",
+  "blurb": "Venture arm of Bosch.",
+  "url": null
+ },
+ {
+  "id": "bpifrance",
+  "name": "Bpifrance",
+  "kind": "investor",
+  "sector": "Sovereign fund",
+  "founded": 2012,
+  "hq": "Maisons-Alfort, France",
+  "blurb": "French public investment bank.",
+  "url": null
+ },
+ {
+  "id": "broadcom",
+  "name": "Broadcom",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1961,
+  "hq": "Palo Alto, US",
+  "blurb": "Supplies custom AI accelerators and data-centre networking chips.",
+  "url": "https://www.broadcom.com"
+ },
+ {
+  "id": "brookfield",
+  "name": "Brookfield Asset Management",
+  "kind": "investor",
+  "sector": "Asset manager",
+  "founded": null,
+  "hq": "New York, US",
+  "blurb": "Asset manager.",
+  "url": null
+ },
+ {
+  "id": "bun",
+  "name": "Bun",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2021,
+  "hq": "San Francisco, US",
+  "blurb": "Open-source JavaScript runtime and toolkit bought by Anthropic.",
+  "url": "https://bun.sh"
+ },
+ {
+  "id": "cambium-capital",
+  "name": "Cambium Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2018,
+  "hq": null,
+  "blurb": "Venture capital firm investing in computing infrastructure.",
+  "url": null
+ },
+ {
+  "id": "capitalg",
+  "name": "CapitalG",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": 2013,
+  "hq": "San Francisco, US",
+  "blurb": "Alphabet's independent growth fund.",
+  "url": "https://capitalg.com"
+ },
+ {
+  "id": "celestial-ai",
+  "name": "Celestial AI",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2020,
+  "hq": "Santa Clara, US",
+  "blurb": "Developed optical interconnect technology for linking AI chips and memory.",
+  "url": null
+ },
+ {
+  "id": "cerebras",
+  "name": "Cerebras",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2015,
+  "hq": "Sunnyvale, US",
+  "blurb": "Builds wafer-scale AI processors and sells fast inference capacity on them.",
+  "url": "https://www.cerebras.ai"
+ },
+ {
+  "id": "character-ai",
+  "name": "Character.AI",
+  "kind": "app",
+  "sector": "Consumer",
+  "founded": 2021,
+  "hq": "Menlo Park, US",
+  "blurb": "Runs a consumer service for chatting with AI characters.",
+  "url": null
+ },
+ {
+  "id": "cisco",
+  "name": "Cisco",
+  "kind": "bigtech",
+  "sector": "Networking",
+  "founded": 1984,
+  "hq": "San Jose, US",
+  "blurb": "Sells networking and security equipment for data centres.",
+  "url": "https://www.cisco.com"
+ },
+ {
+  "id": "clay",
+  "name": "Clay",
+  "kind": "app",
+  "sector": "Enterprise",
+  "founded": 2017,
+  "hq": "New York, US",
+  "blurb": "Makes AI software for sales and go-to-market teams.",
+  "url": null
+ },
+ {
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2009,
+  "hq": "San Francisco, US",
+  "blurb": "Runs a global network and developer cloud, including serverless AI inference.",
+  "url": "https://www.cloudflare.com"
+ },
+ {
+  "id": "coatue",
+  "name": "Coatue",
+  "kind": "investor",
+  "sector": "Hedge fund",
+  "founded": 1999,
+  "hq": "New York, US",
+  "blurb": "Technology-focused investment firm.",
+  "url": "https://www.coatue.com"
+ },
+ {
+  "id": "cognition",
+  "name": "Cognition",
+  "kind": "app",
+  "sector": "Coding",
+  "founded": 2023,
+  "hq": "San Francisco, US",
+  "blurb": "Builds the Devin AI coding agent and owns the Windsurf editor.",
+  "url": "https://cognition.com"
+ },
+ {
+  "id": "cohere",
+  "name": "Cohere",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2019,
+  "hq": "Toronto, Canada",
+  "blurb": "Builds language models and AI tooling aimed at enterprise customers.",
+  "url": "https://cohere.com"
+ },
+ {
+  "id": "conviction",
+  "name": "Conviction",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2022,
+  "hq": "San Francisco, US",
+  "blurb": "AI-focused venture firm founded by Sarah Guo.",
+  "url": null
+ },
+ {
+  "id": "coreweave",
+  "name": "CoreWeave",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2017,
+  "hq": "Livingston, US",
+  "blurb": "Rents out GPU cloud capacity to AI labs and large technology companies.",
+  "url": "https://www.coreweave.com"
+ },
+ {
+  "id": "craft-ventures",
+  "name": "Craft Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2017,
+  "hq": "San Francisco, US",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "creandum",
+  "name": "Creandum",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2003,
+  "hq": "Stockholm, Sweden",
+  "blurb": "European venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "crusoe",
+  "name": "Crusoe",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2018,
+  "hq": "Denver, US",
+  "blurb": "Builds and operates AI data centres and a GPU cloud.",
+  "url": "https://www.crusoe.ai"
+ },
+ {
+  "id": "crv",
+  "name": "CRV",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1970,
+  "hq": "Palo Alto, US",
+  "blurb": "Venture firm.",
+  "url": null
+ },
+ {
+  "id": "d-e-shaw-ventures",
+  "name": "D. E. Shaw Ventures",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": null,
+  "hq": "New York, US",
+  "blurb": "Venture arm of the D. E. Shaw group.",
+  "url": null
+ },
+ {
+  "id": "d1-capital-partners",
+  "name": "D1 Capital Partners",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2018,
+  "hq": "New York, US",
+  "blurb": "Investment firm that backs public and private companies.",
+  "url": null
+ },
+ {
+  "id": "databricks",
+  "name": "Databricks",
+  "kind": "app",
+  "sector": "Data platform",
+  "founded": 2013,
+  "hq": "San Francisco, US",
+  "blurb": "Sells a cloud data and AI platform to enterprises and invests through Databricks Ventures.",
+  "url": "https://www.databricks.com"
+ },
+ {
+  "id": "decagon",
+  "name": "Decagon",
+  "kind": "app",
+  "sector": "Enterprise",
+  "founded": 2023,
+  "hq": "San Francisco, US",
+  "blurb": "Builds AI agents that answer customer support requests over chat, email and voice.",
+  "url": "https://decagon.ai"
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2023,
+  "hq": "Hangzhou, China",
+  "blurb": "Chinese AI lab created by the quant hedge fund High-Flyer.",
+  "url": "https://www.deepseek.com"
+ },
+ {
+  "id": "dell",
+  "name": "Dell Technologies",
+  "kind": "bigtech",
+  "sector": "Hardware",
+  "founded": 1984,
+  "hq": "Round Rock, US",
+  "blurb": "Sells servers and AI infrastructure hardware.",
+  "url": "https://www.dell.com"
+ },
+ {
+  "id": "diffusion",
+  "name": "Diffusion",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": null,
+  "hq": null,
+  "blurb": "Investment firm that co-led Harvey's September 2026 round.",
+  "url": null
+ },
+ {
+  "id": "disruptive",
+  "name": "Disruptive",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": 2012,
+  "hq": "Dallas, US",
+  "blurb": "Investment firm that is Groq's largest backer.",
+  "url": null
+ },
+ {
+  "id": "dragoneer",
+  "name": "Dragoneer Investment Group",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2012,
+  "hq": "San Francisco, US",
+  "blurb": "Growth-oriented investment firm.",
+  "url": null
+ },
+ {
+  "id": "dst-global",
+  "name": "DST Global",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2009,
+  "hq": null,
+  "blurb": "Late-stage technology investment firm.",
+  "url": null
+ },
+ {
+  "id": "eclipse",
+  "name": "Eclipse",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2015,
+  "hq": "Palo Alto, US",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "electronic-arts",
+  "name": "Electronic Arts",
+  "kind": "bigtech",
+  "sector": "Media & entertainment",
+  "founded": 1982,
+  "hq": "Redwood City, US",
+  "blurb": "Video game publisher.",
+  "url": "https://www.ea.com"
+ },
+ {
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2022,
+  "hq": "London, UK",
+  "blurb": "Develops AI voice and audio generation models and tools.",
+  "url": "https://elevenlabs.io"
+ },
+ {
+  "id": "ellerston-capital",
+  "name": "Ellerston Capital",
+  "kind": "investor",
+  "sector": "Asset management",
+  "founded": null,
+  "hq": "Sydney, Australia",
+  "blurb": "Australian fund manager.",
+  "url": null
+ },
+ {
+  "id": "eqt",
+  "name": "EQT",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 1994,
+  "hq": "Stockholm, Sweden",
+  "blurb": "Swedish investment group whose venture and growth funds back technology companies.",
+  "url": null
+ },
+ {
+  "id": "etched",
+  "name": "Etched",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2022,
+  "hq": "San Jose, US",
+  "blurb": "Develops inference chips specialised for transformer models.",
+  "url": "https://www.etched.com"
+ },
+ {
+  "id": "evantic",
+  "name": "Evantic Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2025,
+  "hq": "London, UK",
+  "blurb": "Venture fund founded by former Sequoia partner Matt Miller.",
+  "url": null
+ },
+ {
+  "id": "felicis",
+  "name": "Felicis",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2006,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.felicis.com"
+ },
+ {
+  "id": "fidelity",
+  "name": "Fidelity Management & Research",
+  "kind": "investor",
+  "sector": "Asset management",
+  "founded": 1946,
+  "hq": "Boston, US",
+  "blurb": "Asset manager that invests in late-stage private technology companies.",
+  "url": "https://www.fidelity.com"
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "kind": "app",
+  "sector": "Design",
+  "founded": 2012,
+  "hq": "San Francisco, US",
+  "blurb": "Makes collaborative design software.",
+  "url": null
+ },
+ {
+  "id": "figure-ai",
+  "name": "Figure AI",
+  "kind": "robotics",
+  "sector": "Robotics",
+  "founded": 2022,
+  "hq": "San Jose, US",
+  "blurb": "Builds humanoid robots.",
+  "url": "https://www.figure.ai"
+ },
+ {
+  "id": "fireworks-ai",
+  "name": "Fireworks AI",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2022,
+  "hq": "Redwood City, US",
+  "blurb": "Provides an inference platform for running and customising AI models.",
+  "url": "https://fireworks.ai"
+ },
+ {
+  "id": "firmus",
+  "name": "Firmus Technologies",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2019,
+  "hq": null,
+  "blurb": "Builds AI data centres in Australia.",
+  "url": null
+ },
+ {
+  "id": "fluidstack",
+  "name": "Fluidstack",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2017,
+  "hq": "London, UK",
+  "blurb": "Builds and operates AI data-centre capacity for AI labs.",
+  "url": "https://www.fluidstack.io"
+ },
+ {
+  "id": "founders-fund",
+  "name": "Founders Fund",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2005,
+  "hq": "San Francisco, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://foundersfund.com"
+ },
+ {
+  "id": "g42",
+  "name": "G42",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2018,
+  "hq": "Abu Dhabi, UAE",
+  "blurb": "Abu Dhabi technology group that runs data centres and AI services.",
+  "url": "https://www.g42.ai"
+ },
+ {
+  "id": "general-atlantic",
+  "name": "General Atlantic",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": 1980,
+  "hq": "New York, US",
+  "blurb": "Growth equity firm.",
+  "url": "https://www.generalatlantic.com"
+ },
+ {
+  "id": "general-catalyst",
+  "name": "General Catalyst",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2000,
+  "hq": "Cambridge, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.generalcatalyst.com"
+ },
+ {
+  "id": "georgian",
+  "name": "Georgian",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2008,
+  "hq": "Toronto, Canada",
+  "blurb": "Growth-stage technology investment firm.",
+  "url": null
+ },
+ {
+  "id": "gic",
+  "name": "GIC",
+  "kind": "investor",
+  "sector": "Sovereign fund",
+  "founded": 1981,
+  "hq": "Singapore, Singapore",
+  "blurb": "Singapore sovereign wealth fund that co-led Anthropic's Series G.",
+  "url": "https://www.gic.com.sg"
+ },
+ {
+  "id": "glean",
+  "name": "Glean",
+  "kind": "app",
+  "sector": "Enterprise",
+  "founded": 2019,
+  "hq": "Palo Alto, US",
+  "blurb": "Provides AI search and assistants that work across a company's internal data.",
+  "url": "https://www.glean.com"
+ },
+ {
+  "id": "goldman-sachs",
+  "name": "Goldman Sachs",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 1869,
+  "hq": "New York, US",
+  "blurb": "Investment bank whose alternatives arm makes growth equity investments.",
+  "url": null
+ },
+ {
+  "id": "google",
+  "name": "Google",
+  "kind": "bigtech",
+  "sector": "Cloud & compute",
+  "founded": 1998,
+  "hq": "Mountain View, US",
+  "blurb": "Runs Google Cloud and designs its own TPU AI chips.",
+  "url": "https://www.google.com"
+ },
+ {
+  "id": "google-deepmind",
+  "name": "Google DeepMind",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2010,
+  "hq": "London, UK",
+  "blurb": "Google's AI research lab, originally the London startup DeepMind that Google bought in 2014.",
+  "url": "https://deepmind.google"
+ },
+ {
+  "id": "greenoaks",
+  "name": "Greenoaks",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2012,
+  "hq": "San Francisco, US",
+  "blurb": "Technology investment firm.",
+  "url": null
+ },
+ {
+  "id": "greycroft",
+  "name": "Greycroft",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2006,
+  "hq": "New York, US",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "groq",
+  "name": "Groq",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2016,
+  "hq": "Mountain View, US",
+  "blurb": "Makes inference chips and runs the GroqCloud inference service.",
+  "url": "https://groq.com"
+ },
+ {
+  "id": "gv",
+  "name": "GV",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": 2009,
+  "hq": "Mountain View, US",
+  "blurb": "Venture capital arm backed by Alphabet.",
+  "url": "https://www.gv.com"
+ },
+ {
+  "id": "harvey",
+  "name": "Harvey",
+  "kind": "app",
+  "sector": "Legal",
+  "founded": 2022,
+  "hq": "San Francisco, US",
+  "blurb": "Sells AI software for law firms and corporate legal teams.",
+  "url": "https://www.harvey.ai"
+ },
+ {
+  "id": "helsing",
+  "name": "Helsing",
+  "kind": "robotics",
+  "sector": "Defence",
+  "founded": 2021,
+  "hq": "Munich, Germany",
+  "blurb": "European defence company building AI software and drones.",
+  "url": "https://helsing.ai"
+ },
+ {
+  "id": "heygen",
+  "name": "HeyGen",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2020,
+  "hq": "Los Angeles, US",
+  "blurb": "Makes AI video generation tools for businesses.",
+  "url": "https://www.heygen.com"
+ },
+ {
+  "id": "high-flyer",
+  "name": "High-Flyer",
+  "kind": "investor",
+  "sector": "Hedge fund",
+  "founded": 2016,
+  "hq": "Hangzhou, China",
+  "blurb": "Chinese quantitative hedge fund that created DeepSeek.",
+  "url": null
+ },
+ {
+  "id": "hippocratic-ai",
+  "name": "Hippocratic AI",
+  "kind": "app",
+  "sector": "Healthcare",
+  "founded": 2023,
+  "hq": "Palo Alto, US",
+  "blurb": "Builds patient-facing AI agents for healthcare providers.",
+  "url": null
+ },
+ {
+  "id": "hongshan",
+  "name": "HongShan",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2005,
+  "hq": null,
+  "blurb": "Venture firm formerly known as Sequoia Capital China.",
+  "url": null
+ },
+ {
+  "id": "hugging-face",
+  "name": "Hugging Face",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2016,
+  "hq": "New York, US",
+  "blurb": "Hosts an open platform for sharing AI models, datasets and applications.",
+  "url": null
+ },
+ {
+  "id": "humain",
+  "name": "Humain",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2025,
+  "hq": "Riyadh, Saudi Arabia",
+  "blurb": "Saudi AI company owned by the Public Investment Fund that builds AI data centres.",
+  "url": "https://www.humain.com"
+ },
+ {
+  "id": "hyundai-motor-group",
+  "name": "Hyundai Motor Group",
+  "kind": "investor",
+  "sector": "Corporate investor",
+  "founded": 1998,
+  "hq": "Seoul, South Korea",
+  "blurb": "South Korean carmaker that invests in chip and AI companies.",
+  "url": "https://www.hyundaimotorgroup.com"
+ },
+ {
+  "id": "iconiq",
+  "name": "ICONIQ",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": 2011,
+  "hq": "San Francisco, US",
+  "blurb": "Investment firm that led Anthropic's Series F.",
+  "url": null
+ },
+ {
+  "id": "idg-capital",
+  "name": "IDG Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1993,
+  "hq": "Hong Kong, China",
+  "blurb": "Venture firm active in China.",
+  "url": null
+ },
+ {
+  "id": "index-ventures",
+  "name": "Index Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1996,
+  "hq": "London, UK",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.indexventures.com"
+ },
+ {
+  "id": "inflection-ai",
+  "name": "Inflection AI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2022,
+  "hq": "Palo Alto, US",
+  "blurb": "Maker of the Pi assistant; most of its staff moved to Microsoft in 2024.",
+  "url": "https://inflection.ai"
+ },
+ {
+  "id": "inovia-capital",
+  "name": "Inovia Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2007,
+  "hq": "Montreal, Canada",
+  "blurb": "Canadian venture firm.",
+  "url": null
+ },
+ {
+  "id": "insight-partners",
+  "name": "Insight Partners",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": 1995,
+  "hq": "New York, US",
+  "blurb": "Software-focused investment firm.",
+  "url": null
+ },
+ {
+  "id": "intel",
+  "name": "Intel",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1968,
+  "hq": "Santa Clara, US",
+  "blurb": "Designs and manufactures processors and runs a chip foundry business.",
+  "url": "https://www.intel.com"
+ },
+ {
+  "id": "intel-capital",
+  "name": "Intel Capital",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": 1991,
+  "hq": "Santa Clara, US",
+  "blurb": "Venture investment arm associated with Intel.",
+  "url": "https://www.intelcapital.com"
+ },
+ {
+  "id": "io",
+  "name": "io",
+  "kind": "app",
+  "sector": "Consumer devices",
+  "founded": 2024,
+  "hq": "San Francisco, US",
+  "blurb": "AI device startup co-founded by designer Jony Ive, bought by OpenAI.",
+  "url": null
+ },
+ {
+  "id": "iren",
+  "name": "IREN",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2018,
+  "hq": "Sydney, Australia",
+  "blurb": "Data-centre operator that sells GPU cloud capacity.",
+  "url": "https://iren.com"
+ },
+ {
+  "id": "isomorphic-labs",
+  "name": "Isomorphic Labs",
+  "kind": "app",
+  "sector": "Healthcare",
+  "founded": 2021,
+  "hq": "London, UK",
+  "blurb": "Alphabet-backed company using AI for drug design.",
+  "url": "https://www.isomorphiclabs.com"
+ },
+ {
+  "id": "ivp",
+  "name": "IVP",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1980,
+  "hq": "Menlo Park, US",
+  "blurb": "Later-stage venture capital firm.",
+  "url": "https://www.ivp.com"
+ },
+ {
+  "id": "jane-street",
+  "name": "Jane Street",
+  "kind": "investor",
+  "sector": "Trading firm",
+  "founded": null,
+  "hq": "New York, US",
+  "blurb": "Quantitative trading firm that also invests in AI infrastructure companies.",
+  "url": "https://www.janestreet.com"
+ },
+ {
+  "id": "jp-morgan-asset-management",
+  "name": "J.P. Morgan Asset Management",
+  "kind": "investor",
+  "sector": "Asset manager",
+  "founded": null,
+  "hq": "New York, US",
+  "blurb": "Asset management arm of JPMorgan Chase.",
+  "url": null
+ },
+ {
+  "id": "khosla-ventures",
+  "name": "Khosla Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2004,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture firm and early OpenAI backer.",
+  "url": "https://www.khoslaventures.com"
+ },
+ {
+  "id": "kingdom-holding",
+  "name": "Kingdom Holding",
+  "kind": "investor",
+  "sector": "Investment holding",
+  "founded": 1980,
+  "hq": "Riyadh, Saudi Arabia",
+  "blurb": "Saudi investment company chaired by Prince Alwaleed bin Talal.",
+  "url": null
+ },
+ {
+  "id": "kleiner-perkins",
+  "name": "Kleiner Perkins",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1972,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.kleinerperkins.com"
+ },
+ {
+  "id": "l3harris",
+  "name": "L3Harris",
+  "kind": "bigtech",
+  "sector": "Defence",
+  "founded": 2019,
+  "hq": "Melbourne, US",
+  "blurb": "US defence contractor.",
+  "url": null
+ },
+ {
+  "id": "lambda",
+  "name": "Lambda",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2012,
+  "hq": "San Jose, US",
+  "blurb": "Operates GPU cloud and AI data-centre capacity.",
+  "url": "https://lambda.ai"
+ },
+ {
+  "id": "langchain",
+  "name": "LangChain",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2022,
+  "hq": "San Francisco, US",
+  "blurb": "Makes open-source frameworks and a platform for building AI agents.",
+  "url": "https://www.langchain.com"
+ },
+ {
+  "id": "lightmatter",
+  "name": "Lightmatter",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2017,
+  "hq": "Mountain View, US",
+  "blurb": "Develops photonic interconnect technology for AI data centres.",
+  "url": "https://lightmatter.co"
+ },
+ {
+  "id": "lightspeed-venture-partners",
+  "name": "Lightspeed Venture Partners",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2000,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://lsvp.com"
+ },
+ {
+  "id": "liquid-ai",
+  "name": "Liquid AI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2023,
+  "hq": "Cambridge, US",
+  "blurb": "Builds efficient general-purpose models on a non-transformer architecture.",
+  "url": "https://www.liquid.ai"
+ },
+ {
+  "id": "lovable",
+  "name": "Lovable",
+  "kind": "app",
+  "sector": "Coding",
+  "founded": 2023,
+  "hq": "Stockholm, Sweden",
+  "blurb": "Lets people create apps and websites by describing them to an AI.",
+  "url": "https://lovable.dev"
+ },
+ {
+  "id": "luma-ai",
+  "name": "Luma AI",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2021,
+  "hq": "Redwood City, US",
+  "blurb": "Develops multimodal AI models for generating video and images.",
+  "url": null
+ },
+ {
+  "id": "lux-capital",
+  "name": "Lux Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2000,
+  "hq": "New York, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.luxcapital.com"
+ },
+ {
+  "id": "macquarie-capital",
+  "name": "Macquarie Capital",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": null,
+  "hq": "Sydney, Australia",
+  "blurb": "Investment arm of Macquarie Group.",
+  "url": null
+ },
+ {
+  "id": "magic",
+  "name": "Magic",
+  "kind": "lab",
+  "sector": "Coding",
+  "founded": 2022,
+  "hq": "San Francisco, US",
+  "blurb": "Builds code-generation models with very large context windows.",
+  "url": "https://magic.dev"
+ },
+ {
+  "id": "marvell",
+  "name": "Marvell",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1995,
+  "hq": "Santa Clara, US",
+  "blurb": "Makes data-centre connectivity and custom silicon chips.",
+  "url": "https://www.marvell.com"
+ },
+ {
+  "id": "meituan",
+  "name": "Meituan",
+  "kind": "bigtech",
+  "sector": "Consumer internet",
+  "founded": 2010,
+  "hq": "Beijing, China",
+  "blurb": "Chinese delivery and services platform that invests through its Long-Z venture arm.",
+  "url": null
+ },
+ {
+  "id": "menlo-ventures",
+  "name": "Menlo Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1976,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://menlovc.com"
+ },
+ {
+  "id": "mercor",
+  "name": "Mercor",
+  "kind": "app",
+  "sector": "Data & evaluation",
+  "founded": 2023,
+  "hq": "San Francisco, US",
+  "blurb": "Connects AI labs with domain experts who help train and evaluate models.",
+  "url": "https://www.mercor.com"
+ },
+ {
+  "id": "meritech-capital",
+  "name": "Meritech Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1999,
+  "hq": "Palo Alto, US",
+  "blurb": "Later-stage venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "meta",
+  "name": "Meta",
+  "kind": "bigtech",
+  "sector": "Consumer",
+  "founded": 2004,
+  "hq": "Menlo Park, US",
+  "blurb": "Social media company that builds its own AI models and data centres.",
+  "url": "https://www.meta.com"
+ },
+ {
+  "id": "mgx",
+  "name": "MGX",
+  "kind": "investor",
+  "sector": "Sovereign fund",
+  "founded": 2024,
+  "hq": "Abu Dhabi, UAE",
+  "blurb": "Abu Dhabi investment company focused on AI and advanced technology.",
+  "url": "https://www.mgx.ae"
+ },
+ {
+  "id": "micron",
+  "name": "Micron",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1978,
+  "hq": "Boise, US",
+  "blurb": "Memory chip maker.",
+  "url": "https://www.micron.com"
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "kind": "bigtech",
+  "sector": "Cloud & compute",
+  "founded": 1975,
+  "hq": "Redmond, US",
+  "blurb": "Software company that runs the Azure cloud and invests in AI labs.",
+  "url": "https://www.microsoft.com"
+ },
+ {
+  "id": "midjourney",
+  "name": "Midjourney",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2021,
+  "hq": "San Francisco, US",
+  "blurb": "Independent lab that makes AI image and video generation models.",
+  "url": null
+ },
+ {
+  "id": "mistral-ai",
+  "name": "Mistral AI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2023,
+  "hq": "Paris, France",
+  "blurb": "French developer of open and commercial AI models.",
+  "url": "https://mistral.ai"
+ },
+ {
+  "id": "modal",
+  "name": "Modal",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2021,
+  "hq": "New York, US",
+  "blurb": "Offers serverless cloud infrastructure for AI workloads.",
+  "url": "https://modal.com"
+ },
+ {
+  "id": "moonshot-ai",
+  "name": "Moonshot AI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2023,
+  "hq": "Beijing, China",
+  "blurb": "Chinese developer of the Kimi chatbot and models.",
+  "url": "https://www.moonshot.ai"
+ },
+ {
+  "id": "mosaicml",
+  "name": "MosaicML",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2021,
+  "hq": "San Francisco, US",
+  "blurb": "AI model training startup bought by Databricks.",
+  "url": null
+ },
+ {
+  "id": "mubadala-capital",
+  "name": "Mubadala Capital",
+  "kind": "investor",
+  "sector": "Asset management",
+  "founded": 2011,
+  "hq": "Abu Dhabi, UAE",
+  "blurb": "Asset management arm of Abu Dhabi's Mubadala.",
+  "url": "https://www.mubadalacapital.ae"
+ },
+ {
+  "id": "mufg",
+  "name": "Mitsubishi UFJ Financial Group",
+  "kind": "investor",
+  "sector": "Bank",
+  "founded": 2005,
+  "hq": "Tokyo, Japan",
+  "blurb": "Japan's largest banking group.",
+  "url": null
+ },
+ {
+  "id": "n8n",
+  "name": "n8n",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2019,
+  "hq": "Berlin, Germany",
+  "blurb": "Makes a workflow automation platform used to build AI-driven automations.",
+  "url": "https://n8n.io"
+ },
+ {
+  "id": "nea",
+  "name": "NEA",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1977,
+  "hq": null,
+  "blurb": "Venture capital firm, also known as New Enterprise Associates.",
+  "url": null
+ },
+ {
+  "id": "nebius",
+  "name": "Nebius",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": null,
+  "hq": "Amsterdam, Netherlands",
+  "blurb": "Provides AI cloud infrastructure and dedicated GPU capacity.",
+  "url": "https://nebius.com"
+ },
+ {
+  "id": "neon",
+  "name": "Neon",
+  "kind": "app",
+  "sector": "Data platform",
+  "founded": 2021,
+  "hq": "San Francisco, US",
+  "blurb": "Serverless Postgres database company bought by Databricks.",
+  "url": null
+ },
+ {
+  "id": "nfdg",
+  "name": "NFDG",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2023,
+  "hq": "San Francisco, US",
+  "blurb": "Investment partnership run by Nat Friedman and Daniel Gross.",
+  "url": null
+ },
+ {
+  "id": "nokia",
+  "name": "Nokia",
+  "kind": "bigtech",
+  "sector": "Networking",
+  "founded": 1865,
+  "hq": "Espoo, Finland",
+  "blurb": "Telecom and data-centre networking equipment maker.",
+  "url": "https://www.nokia.com"
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "kind": "app",
+  "sector": "Enterprise",
+  "founded": 2013,
+  "hq": "San Francisco, US",
+  "blurb": "Makes a workspace app for notes, documents and projects with built-in AI.",
+  "url": null
+ },
+ {
+  "id": "nscale",
+  "name": "Nscale",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2024,
+  "hq": "London, UK",
+  "blurb": "Builds AI data centres and supplies GPU capacity in Europe and the US.",
+  "url": "https://www.nscale.com"
+ },
+ {
+  "id": "nvidia",
+  "name": "Nvidia",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1993,
+  "hq": "Santa Clara, US",
+  "blurb": "Designs the GPUs and networking systems that most AI models are trained and run on.",
+  "url": "https://www.nvidia.com"
+ },
+ {
+  "id": "ontario-teachers",
+  "name": "Ontario Teachers' Pension Plan",
+  "kind": "investor",
+  "sector": "Pension fund",
+  "founded": 1990,
+  "hq": "Toronto, Canada",
+  "blurb": "Canadian pension fund.",
+  "url": null
+ },
+ {
+  "id": "openai",
+  "name": "OpenAI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2015,
+  "hq": "San Francisco, US",
+  "blurb": "Develops the GPT models and ChatGPT.",
+  "url": "https://openai.com"
+ },
+ {
+  "id": "openevidence",
+  "name": "OpenEvidence",
+  "kind": "app",
+  "sector": "Healthcare",
+  "founded": 2022,
+  "hq": "Miami, US",
+  "blurb": "Runs an AI medical information assistant for doctors.",
+  "url": null
+ },
+ {
+  "id": "oracle",
+  "name": "Oracle",
+  "kind": "bigtech",
+  "sector": "Cloud & compute",
+  "founded": 1977,
+  "hq": "Austin, US",
+  "blurb": "Enterprise software company whose cloud unit rents large AI compute capacity.",
+  "url": "https://www.oracle.com"
+ },
+ {
+  "id": "orbis-investments",
+  "name": "Orbis Investments",
+  "kind": "investor",
+  "sector": "Asset management",
+  "founded": 1989,
+  "hq": "Hamilton, Bermuda",
+  "blurb": "Asset manager.",
+  "url": null
+ },
+ {
+  "id": "parkway-venture-capital",
+  "name": "Parkway Venture Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": null,
+  "hq": "New York, US",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "peak-xv",
+  "name": "Peak XV",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2006,
+  "hq": "Bengaluru, India",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "periodic-labs",
+  "name": "Periodic Labs",
+  "kind": "lab",
+  "sector": "AI for science",
+  "founded": 2025,
+  "hq": null,
+  "blurb": "Builds AI scientists and the automated physical labs they run, starting with materials discovery.",
+  "url": null
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "kind": "app",
+  "sector": "Search",
+  "founded": 2022,
+  "hq": "San Francisco, US",
+  "blurb": "Runs an AI answer engine that responds to questions with cited web sources.",
+  "url": null
+ },
+ {
+  "id": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "kind": "robotics",
+  "sector": "Robotics",
+  "founded": 2024,
+  "hq": "San Francisco, US",
+  "blurb": "Develops general-purpose AI models for controlling robots.",
+  "url": null
+ },
+ {
+  "id": "pika",
+  "name": "Pika",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2023,
+  "hq": "Palo Alto, US",
+  "blurb": "Makes an AI video generation product.",
+  "url": null
+ },
+ {
+  "id": "pinecone",
+  "name": "Pinecone",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2019,
+  "hq": "New York, US",
+  "blurb": "Makes a vector database used by AI applications.",
+  "url": "https://www.pinecone.io"
+ },
+ {
+  "id": "pollen-robotics",
+  "name": "Pollen Robotics",
+  "kind": "robotics",
+  "sector": "Robotics",
+  "founded": 2016,
+  "hq": "Bordeaux, France",
+  "blurb": "French maker of the Reachy humanoid robot, owned by Hugging Face.",
+  "url": null
+ },
+ {
+  "id": "poolside",
+  "name": "Poolside",
+  "kind": "app",
+  "sector": "Coding",
+  "founded": 2023,
+  "hq": null,
+  "blurb": "Builds AI models for software development.",
+  "url": "https://poolside.ai"
+ },
+ {
+  "id": "premji-invest",
+  "name": "Premji Invest",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2006,
+  "hq": "Bengaluru, India",
+  "blurb": "Investment firm backed by Azim Premji.",
+  "url": null
+ },
+ {
+  "id": "prima-materia",
+  "name": "Prima Materia",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2021,
+  "hq": "Stockholm, Sweden",
+  "blurb": "Investment company of Spotify founder Daniel Ek.",
+  "url": null
+ },
+ {
+  "id": "prosperity7",
+  "name": "Prosperity7 Ventures",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": 2019,
+  "hq": "Dhahran, Saudi Arabia",
+  "blurb": "Venture fund backed by Saudi Aramco.",
+  "url": "https://www.prosperity7vc.com"
+ },
+ {
+  "id": "prysm-capital",
+  "name": "Prysm Capital",
+  "kind": "investor",
+  "sector": "Growth investor",
+  "founded": 2019,
+  "hq": null,
+  "blurb": "Growth-stage investment firm.",
+  "url": null
+ },
+ {
+  "id": "psp-investments",
+  "name": "PSP Investments",
+  "kind": "investor",
+  "sector": "Pension fund",
+  "founded": 1999,
+  "hq": "Ottawa, Canada",
+  "blurb": "Canadian public pension investment manager.",
+  "url": null
+ },
+ {
+  "id": "public-investment-fund",
+  "name": "Public Investment Fund",
+  "kind": "investor",
+  "sector": "Sovereign fund",
+  "founded": 1971,
+  "hq": "Riyadh, Saudi Arabia",
+  "blurb": "Saudi Arabia's sovereign wealth fund.",
+  "url": "https://www.pif.gov.sa"
+ },
+ {
+  "id": "qatar-investment-authority",
+  "name": "Qatar Investment Authority",
+  "kind": "investor",
+  "sector": "Sovereign fund",
+  "founded": 2005,
+  "hq": "Doha, Qatar",
+  "blurb": "Qatar's sovereign wealth fund.",
+  "url": "https://www.qia.qa"
+ },
+ {
+  "id": "radical-ventures",
+  "name": "Radical Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2017,
+  "hq": "Toronto, Canada",
+  "blurb": "AI-focused venture firm.",
+  "url": null
+ },
+ {
+  "id": "redpoint",
+  "name": "Redpoint Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1999,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.redpoint.com"
+ },
+ {
+  "id": "reflection-ai",
+  "name": "Reflection AI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2024,
+  "hq": "New York, US",
+  "blurb": "Lab founded by former Google DeepMind researchers that aims to build open frontier models.",
+  "url": "https://reflection.ai"
+ },
+ {
+  "id": "replicate",
+  "name": "Replicate",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2019,
+  "hq": "San Francisco, US",
+  "blurb": "Platform for deploying and running AI models through an API.",
+  "url": "https://replicate.com"
+ },
+ {
+  "id": "replit",
+  "name": "Replit",
+  "kind": "app",
+  "sector": "Coding",
+  "founded": 2016,
+  "hq": "Foster City, US",
+  "blurb": "Offers a browser-based platform where people build and deploy software with an AI agent.",
+  "url": "https://replit.com"
+ },
+ {
+  "id": "ribbit-capital",
+  "name": "Ribbit Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2012,
+  "hq": "Palo Alto, US",
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "runway",
+  "name": "Runway",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2018,
+  "hq": "New York, US",
+  "blurb": "Develops AI models and tools for generating video.",
+  "url": "https://runway.com"
+ },
+ {
+  "id": "saab",
+  "name": "Saab",
+  "kind": "bigtech",
+  "sector": "Defence",
+  "founded": 1937,
+  "hq": "Stockholm, Sweden",
+  "blurb": "Swedish defence and aerospace company.",
+  "url": null
+ },
+ {
+  "id": "safe-superintelligence",
+  "name": "Safe Superintelligence",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2024,
+  "hq": "Palo Alto, US",
+  "blurb": "Research lab co-founded by Ilya Sutskever to build a safe superintelligent AI, with no product yet.",
+  "url": "https://ssi.inc"
+ },
+ {
+  "id": "sakana-ai",
+  "name": "Sakana AI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2023,
+  "hq": "Tokyo, Japan",
+  "blurb": "Tokyo research lab building AI models for Japan.",
+  "url": "https://sakana.ai"
+ },
+ {
+  "id": "salesforce-ventures",
+  "name": "Salesforce Ventures",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": 2009,
+  "hq": "San Francisco, US",
+  "blurb": "Venture arm of Salesforce.",
+  "url": "https://salesforceventures.com"
+ },
+ {
+  "id": "sambanova",
+  "name": "SambaNova",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2017,
+  "hq": "San Jose, US",
+  "blurb": "Builds AI inference chips and systems and operates an AI cloud on them.",
+  "url": "https://sambanova.ai"
+ },
+ {
+  "id": "samsung",
+  "name": "Samsung",
+  "kind": "bigtech",
+  "sector": "Electronics",
+  "founded": 1969,
+  "hq": "Suwon, South Korea",
+  "blurb": "Electronics group that makes memory chips and invests in chip startups.",
+  "url": "https://www.samsung.com"
+ },
+ {
+  "id": "samsung-next",
+  "name": "Samsung Next",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": null,
+  "hq": "Mountain View, US",
+  "blurb": "Samsung's venture investment arm.",
+  "url": null
+ },
+ {
+  "id": "samsung-securities",
+  "name": "Samsung Securities",
+  "kind": "investor",
+  "sector": "Financial services",
+  "founded": 1982,
+  "hq": "Seoul, South Korea",
+  "blurb": "South Korean securities and investment firm.",
+  "url": null
+ },
+ {
+  "id": "sap",
+  "name": "SAP",
+  "kind": "bigtech",
+  "sector": "Enterprise",
+  "founded": 1972,
+  "hq": "Walldorf, Germany",
+  "blurb": "German enterprise software company.",
+  "url": "https://www.sap.com"
+ },
+ {
+  "id": "sapphire-ventures",
+  "name": "Sapphire Ventures",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": null,
+  "hq": null,
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "scale-ai",
+  "name": "Scale AI",
+  "kind": "app",
+  "sector": "Data & evaluation",
+  "founded": 2016,
+  "hq": "San Francisco, US",
+  "blurb": "Supplies labelled data and evaluation services for AI developers.",
+  "url": "https://scale.com"
+ },
+ {
+  "id": "schwarz-group",
+  "name": "Schwarz Group",
+  "kind": "investor",
+  "sector": "Corporate investor",
+  "founded": 1930,
+  "hq": "Neckarsulm, Germany",
+  "blurb": "German retail group that owns Lidl and Kaufland and backs European AI companies.",
+  "url": "https://gruppe.schwarz"
+ },
+ {
+  "id": "sequoia-capital",
+  "name": "Sequoia Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 1972,
+  "hq": "Menlo Park, US",
+  "blurb": "Venture capital firm.",
+  "url": "https://www.sequoiacap.com"
+ },
+ {
+  "id": "shield-ai",
+  "name": "Shield AI",
+  "kind": "robotics",
+  "sector": "Defence",
+  "founded": 2015,
+  "hq": "San Diego, US",
+  "blurb": "Builds autonomy software and aircraft for defence.",
+  "url": "https://shield.ai"
+ },
+ {
+  "id": "sierra",
+  "name": "Sierra",
+  "kind": "app",
+  "sector": "Enterprise",
+  "founded": 2023,
+  "hq": "San Francisco, US",
+  "blurb": "Builds AI agents that handle customer service for large companies.",
+  "url": null
+ },
+ {
+  "id": "sk-hynix",
+  "name": "SK Hynix",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1983,
+  "hq": "Icheon, South Korea",
+  "blurb": "Memory chip maker supplying high-bandwidth memory for AI processors.",
+  "url": "https://www.skhynix.com"
+ },
+ {
+  "id": "skild-ai",
+  "name": "Skild AI",
+  "kind": "robotics",
+  "sector": "Robotics",
+  "founded": 2023,
+  "hq": "Pittsburgh, US",
+  "blurb": "Develops general-purpose AI models for robots.",
+  "url": "https://www.skild.ai"
+ },
+ {
+  "id": "snowflake",
+  "name": "Snowflake",
+  "kind": "app",
+  "sector": "Data platform",
+  "founded": 2012,
+  "hq": "Menlo Park, US",
+  "blurb": "Publicly traded cloud data platform company.",
+  "url": "https://www.snowflake.com"
+ },
+ {
+  "id": "softbank",
+  "name": "SoftBank",
+  "kind": "investor",
+  "sector": "Conglomerate",
+  "founded": 1981,
+  "hq": "Tokyo, Japan",
+  "blurb": "Japanese investment group that backs AI companies and owns chip designers.",
+  "url": "https://group.softbank"
+ },
+ {
+  "id": "spacex",
+  "name": "SpaceX",
+  "kind": "infra",
+  "sector": "Space & compute",
+  "founded": 2002,
+  "hq": "Starbase, US",
+  "blurb": "Elon Musk's rocket and satellite company, which bought xAI in 2026.",
+  "url": "https://www.spacex.com"
+ },
+ {
+  "id": "spark-capital",
+  "name": "Spark Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2005,
+  "hq": null,
+  "blurb": "Venture capital firm.",
+  "url": null
+ },
+ {
+  "id": "stability-ai",
+  "name": "Stability AI",
+  "kind": "lab",
+  "sector": "Media generation",
+  "founded": 2019,
+  "hq": "London, UK",
+  "blurb": "Develops the Stable Diffusion image models and other media generation models.",
+  "url": "https://stability.ai"
+ },
+ {
+  "id": "stargate-project",
+  "name": "Stargate Project",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2025,
+  "hq": null,
+  "blurb": "Venture set up to build AI data-centre infrastructure for OpenAI in the United States.",
+  "url": "https://openai.com/index/announcing-the-stargate-project/"
+ },
+ {
+  "id": "statsig",
+  "name": "Statsig",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2021,
+  "hq": "Bellevue, US",
+  "blurb": "Product experimentation and feature-flag platform bought by OpenAI.",
+  "url": "https://statsig.com"
+ },
+ {
+  "id": "suno",
+  "name": "Suno",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2022,
+  "hq": "Cambridge, US",
+  "blurb": "Makes an AI product that generates songs from text prompts.",
+  "url": "https://suno.com"
+ },
+ {
+  "id": "supabase",
+  "name": "Supabase",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2020,
+  "hq": null,
+  "blurb": "Offers an open-source Postgres-based backend platform for developers.",
+  "url": "https://supabase.com"
+ },
+ {
+  "id": "sv-angel",
+  "name": "SV Angel",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2009,
+  "hq": "San Francisco, US",
+  "blurb": "Early-stage investment firm.",
+  "url": null
+ },
+ {
+  "id": "synthesia",
+  "name": "Synthesia",
+  "kind": "app",
+  "sector": "Media generation",
+  "founded": 2017,
+  "hq": "London, UK",
+  "blurb": "Makes an AI video platform with avatars, used for corporate training and communications.",
+  "url": "https://www.synthesia.io"
+ },
+ {
+  "id": "t-capital",
+  "name": "T.Capital",
+  "kind": "investor",
+  "sector": "Corporate venture",
+  "founded": null,
+  "hq": null,
+  "blurb": "Deutsche Telekom's venture investment arm.",
+  "url": null
+ },
+ {
+  "id": "t-rowe-price",
+  "name": "T. Rowe Price",
+  "kind": "investor",
+  "sector": "Asset management",
+  "founded": 1937,
+  "hq": "Baltimore, US",
+  "blurb": "Asset manager that invests in late-stage private technology companies.",
+  "url": "https://www.troweprice.com"
+ },
+ {
+  "id": "tabular",
+  "name": "Tabular",
+  "kind": "app",
+  "sector": "Data platform",
+  "founded": 2021,
+  "hq": "San Jose, US",
+  "blurb": "Data optimisation startup bought by Databricks.",
+  "url": null
+ },
+ {
+  "id": "tcv",
+  "name": "TCV",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": 1995,
+  "hq": "Menlo Park, US",
+  "blurb": "Growth equity firm.",
+  "url": "https://www.tcv.com"
+ },
+ {
+  "id": "temasek",
+  "name": "Temasek",
+  "kind": "investor",
+  "sector": "Sovereign fund",
+  "founded": 1974,
+  "hq": "Singapore, Singapore",
+  "blurb": "Singapore state-owned investment company.",
+  "url": "https://www.temasek.com.sg"
+ },
+ {
+  "id": "tencent",
+  "name": "Tencent",
+  "kind": "bigtech",
+  "sector": "Consumer internet",
+  "founded": 1998,
+  "hq": "Shenzhen, China",
+  "blurb": "Chinese internet group and investor in Chinese AI startups.",
+  "url": "https://www.tencent.com"
+ },
+ {
+  "id": "tenstorrent",
+  "name": "Tenstorrent",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 2016,
+  "hq": "Santa Clara, US",
+  "blurb": "Designs AI processors and licensable RISC-V chip technology.",
+  "url": "https://tenstorrent.com"
+ },
+ {
+  "id": "thinking-machines-lab",
+  "name": "Thinking Machines Lab",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2025,
+  "hq": "San Francisco, US",
+  "blurb": "AI research and product lab.",
+  "url": "https://thinkingmachines.ai"
+ },
+ {
+  "id": "thrive-capital",
+  "name": "Thrive Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2009,
+  "hq": "New York, US",
+  "blurb": "Venture firm that led OpenAI's 2024 round.",
+  "url": null
+ },
+ {
+  "id": "tiger-global",
+  "name": "Tiger Global",
+  "kind": "investor",
+  "sector": "Hedge fund",
+  "founded": 2001,
+  "hq": "New York, US",
+  "blurb": "Investment firm backing public and private technology companies.",
+  "url": "https://www.tigerglobal.com"
+ },
+ {
+  "id": "together-ai",
+  "name": "Together AI",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 2022,
+  "hq": "San Francisco, US",
+  "blurb": "Runs a cloud for training and serving open-source AI models.",
+  "url": "https://www.together.ai"
+ },
+ {
+  "id": "tpg",
+  "name": "TPG",
+  "kind": "investor",
+  "sector": "Private equity",
+  "founded": 1992,
+  "hq": "Fort Worth, US",
+  "blurb": "Private equity firm.",
+  "url": null
+ },
+ {
+  "id": "tsmc",
+  "name": "TSMC",
+  "kind": "infra",
+  "sector": "Chips",
+  "founded": 1987,
+  "hq": "Hsinchu, Taiwan",
+  "blurb": "Contract chip manufacturer that fabricates advanced AI processors for chip designers.",
+  "url": "https://www.tsmc.com"
+ },
+ {
+  "id": "twg-global",
+  "name": "TWG Global",
+  "kind": "investor",
+  "sector": "Holding company",
+  "founded": 2024,
+  "hq": null,
+  "blurb": "Investment firm formed by Thomas Tull and Mark Walter.",
+  "url": null
+ },
+ {
+  "id": "uber",
+  "name": "Uber",
+  "kind": "bigtech",
+  "sector": "Mobility",
+  "founded": 2009,
+  "hq": "San Francisco, US",
+  "blurb": "Ride-hailing and delivery company.",
+  "url": null
+ },
+ {
+  "id": "universal-music-group",
+  "name": "Universal Music Group",
+  "kind": "bigtech",
+  "sector": "Media & entertainment",
+  "founded": 1934,
+  "hq": "Hilversum, Netherlands",
+  "blurb": "Major record company.",
+  "url": null
+ },
+ {
+  "id": "valor-equity-partners",
+  "name": "Valor Equity Partners",
+  "kind": "investor",
+  "sector": "Growth equity",
+  "founded": null,
+  "hq": "Chicago, US",
+  "blurb": "Growth investment firm.",
+  "url": "https://www.valorep.com"
+ },
+ {
+  "id": "vercel",
+  "name": "Vercel",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2015,
+  "hq": "San Francisco, US",
+  "blurb": "Runs a cloud platform for building and hosting web apps.",
+  "url": "https://vercel.com"
+ },
+ {
+  "id": "vista-equity-partners",
+  "name": "Vista Equity Partners",
+  "kind": "investor",
+  "sector": "Private equity",
+  "founded": 2000,
+  "hq": "Austin, US",
+  "blurb": "Private equity firm focused on enterprise software and technology.",
+  "url": "https://www.vistaequitypartners.com"
+ },
+ {
+  "id": "vy-capital",
+  "name": "Vy Capital",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2013,
+  "hq": "Dubai, UAE",
+  "blurb": "Technology investment firm.",
+  "url": null
+ },
+ {
+  "id": "warner-music-group",
+  "name": "Warner Music Group",
+  "kind": "bigtech",
+  "sector": "Media & entertainment",
+  "founded": 1958,
+  "hq": "New York, US",
+  "blurb": "Major record company.",
+  "url": null
+ },
+ {
+  "id": "waymo",
+  "name": "Waymo",
+  "kind": "robotics",
+  "sector": "Autonomous vehicles",
+  "founded": 2009,
+  "hq": "Mountain View, US",
+  "blurb": "Alphabet's self-driving company, which runs a robotaxi service.",
+  "url": "https://waymo.com"
+ },
+ {
+  "id": "wayve",
+  "name": "Wayve",
+  "kind": "robotics",
+  "sector": "Autonomous vehicles",
+  "founded": 2017,
+  "hq": "London, UK",
+  "blurb": "Develops AI driving software for cars.",
+  "url": null
+ },
+ {
+  "id": "weaviate",
+  "name": "Weaviate",
+  "kind": "app",
+  "sector": "Developer tools",
+  "founded": 2019,
+  "hq": "Amsterdam, Netherlands",
+  "blurb": "Makes an open-source vector database.",
+  "url": null
+ },
+ {
+  "id": "weights-and-biases",
+  "name": "Weights & Biases",
+  "kind": "app",
+  "sector": "Data & evaluation",
+  "founded": 2017,
+  "hq": "San Francisco, US",
+  "blurb": "Developer platform for tracking and evaluating AI model training.",
+  "url": "https://wandb.ai"
+ },
+ {
+  "id": "wellington-management",
+  "name": "Wellington Management",
+  "kind": "investor",
+  "sector": "Asset manager",
+  "founded": null,
+  "hq": "Boston, US",
+  "blurb": "Asset manager that also invests in private companies.",
+  "url": null
+ },
+ {
+  "id": "windsurf",
+  "name": "Windsurf (Codeium)",
+  "kind": "app",
+  "sector": "Coding",
+  "founded": 2021,
+  "hq": "Mountain View, US",
+  "blurb": "AI coding assistant and editor, formerly called Codeium, now part of Cognition.",
+  "url": null
+ },
+ {
+  "id": "world-labs",
+  "name": "World Labs",
+  "kind": "lab",
+  "sector": "World models",
+  "founded": 2024,
+  "hq": "San Francisco, US",
+  "blurb": "Fei-Fei Li's startup building models that generate and understand 3D worlds.",
+  "url": "https://www.worldlabs.ai"
+ },
+ {
+  "id": "wpp",
+  "name": "WPP",
+  "kind": "bigtech",
+  "sector": "Advertising",
+  "founded": 1985,
+  "hq": "London, UK",
+  "blurb": "Advertising and communications group.",
+  "url": "https://www.wpp.com"
+ },
+ {
+  "id": "writer",
+  "name": "Writer",
+  "kind": "app",
+  "sector": "Enterprise",
+  "founded": 2020,
+  "hq": "San Francisco, US",
+  "blurb": "Sells a generative AI platform to enterprises.",
+  "url": "https://writer.com"
+ },
+ {
+  "id": "x",
+  "name": "X",
+  "kind": "app",
+  "sector": "Social media",
+  "founded": 2006,
+  "hq": "Bastrop, US",
+  "blurb": "Social network formerly called Twitter, merged into xAI in 2025.",
+  "url": "https://x.com"
+ },
+ {
+  "id": "xai",
+  "name": "xAI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2023,
+  "hq": "Austin, US",
+  "blurb": "Develops the Grok models and operates the Colossus supercomputers.",
+  "url": "https://x.ai"
+ },
+ {
+  "id": "y-combinator",
+  "name": "Y Combinator",
+  "kind": "investor",
+  "sector": "Venture capital",
+  "founded": 2005,
+  "hq": "San Francisco, US",
+  "blurb": "Startup accelerator and early-stage investor.",
+  "url": null
+ },
+ {
+  "id": "zhipu-ai",
+  "name": "Zhipu AI",
+  "kind": "lab",
+  "sector": "Foundation models",
+  "founded": 2019,
+  "hq": "Beijing, China",
+  "blurb": "Chinese large-model developer spun out of Tsinghua University, listed in Hong Kong in January 2026.",
+  "url": null
+ },
+ {
+  "id": "zt-systems",
+  "name": "ZT Systems",
+  "kind": "infra",
+  "sector": "Cloud & compute",
+  "founded": 1994,
+  "hq": "Secaucus, US",
+  "blurb": "Designs AI and general-purpose compute infrastructure for hyperscale cloud providers.",
+  "url": null
+ }
+]
