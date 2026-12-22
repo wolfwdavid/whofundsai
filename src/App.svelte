@@ -3,6 +3,7 @@
 <script>
   import { onMount, flushSync } from 'svelte';
   import V from './V.svelte';
+  import Chart from './Chart.svelte';
   import { createApp } from './lib/app.js';
   import { U, S, hc, cx, arr, ref } from './lib/shim.js';
 
@@ -46,7 +47,7 @@
         <div style={S(v.hdrSearchWrap)}>
           <input value={v.q ?? ''} oninput={v.onQ} onkeydown={v.onKey} onfocus={v.onFocusHeader} onblur={v.onBlur} placeholder={v.hdrPh} aria-label="Search a company or investor" style={S(v.hdrInput)}>
           {#if v.showHeaderSuggest}
-            <div class="sg-pop" style="position:absolute;top:46px;right:0;width:min(380px, calc(100vw - 40px));background:var(--card);border:1.5px solid var(--ink);border-radius:14px;box-shadow:0 18px 40px rgba(20,20,20,.18);overflow:hidden;z-index:80;">
+            <div class="sg-pop" style="position:absolute;top:46px;right:0;width:min(380px, calc(100vw - 40px));background:var(--card);border:1.5px solid var(--ink);border-radius:14px;box-shadow:0 18px 40px rgb(var(--ink-rgb) / .18);overflow:hidden;z-index:80;">
               {#each arr(v.suggestions) as s}
                 <button onmousedown={s?.go} onmouseenter={s?.hover} class={s?.cls}><span class="sg-cv"><V n={s?.cv} /></span><span class="sg-t"><span class="t"><V n={s?.title} /></span><span class="a"><V n={s?.author} /></span></span><span class="s"><V n={s?.sub} /></span></button>
               {/each}
@@ -56,7 +57,8 @@
       {/if}
       {#if v.navText}
         <div style="display:flex;align-items:center;">
-          <button onclick={v.goNetwork} style={S(v.navBtnNetwork)} class={hc("color:var(--accent);")}>Network</button>
+          <button onclick={v.goNetwork} style={S(v.navBtnNetwork)} class={hc("color:var(--accent);")}>Map</button>
+          <button onclick={v.goNew} style={S(v.navBtnNew)} class={hc("color:var(--accent);")}>Deals</button>
           <button onclick={v.goStats} style={S(v.navBtnStats)} class={hc("color:var(--accent);")}>Stats</button>
           <button onclick={v.goAbout} style={S(v.navBtnAbout)} class={hc("color:var(--accent);")}>About</button>
         </div>
@@ -78,12 +80,14 @@
   </div>
   {/if}
 
+  {#if v.pgChart}<Chart c={v.chart} />{/if}
+
   {#if v.pgHome}
     <div data-screen-label="Home" style="position:relative;min-height:100dvh;overflow:hidden;">
       <div data-wall="1" style={S(v.wallStyle)}>
         {#each arr(v.wallCovers) as w}
           <div onclick={w?.go} data-bk={w?.id} style={S(w?.wrap)} class={hc("z-index:80;")}>
-            <div data-hb="1" style={S(w?.inner)} class={hc("transform:translateY(-8px) scale(1.1);box-shadow:0 16px 34px rgba(20,20,20,.3);")}>
+            <div data-hb="1" style={S(w?.inner)} class={hc("transform:translateY(-8px) scale(1.1);box-shadow:0 16px 34px rgb(var(--ink-rgb) / .3);")}>
               <V n={w?.cv} />
             </div>
           </div>
@@ -123,9 +127,9 @@
           <h1 style={S(v.heroH1)}>Every AI company<br>has someone behind it.</h1>
           <p style={S(v.heroP)}>WhoFundsAI maps AI companies, the investors behind them, and the deals that tie them together. Every link is a dated, sourced deal.<V n={v.introTail} /></p>
           <div style={S(v.heroSearchWrap)}>
-            <input value={v.q ?? ''} oninput={v.onQ} onkeydown={v.onKey} onfocus={v.onFocusHome} onblur={v.onBlur} placeholder={v.homePlaceholder} style="width:100%;height:56px;border:1.5px solid var(--ink);border-radius:999px;padding:0 26px;font-size:16.5px;background:var(--paper);color:var(--ink);font-family:inherit;box-sizing:border-box;box-shadow:0 4px 0 rgba(20,20,20,.9);">
+            <input value={v.q ?? ''} oninput={v.onQ} onkeydown={v.onKey} onfocus={v.onFocusHome} onblur={v.onBlur} placeholder={v.homePlaceholder} style="width:100%;height:56px;border:1.5px solid var(--ink);border-radius:999px;padding:0 26px;font-size:16.5px;background:var(--paper);color:var(--ink);font-family:inherit;box-sizing:border-box;box-shadow:0 4px 0 rgb(var(--ink-rgb) / .9);">
             {#if v.showHomeSuggest}
-              <div class="sg-pop" style="position:absolute;top:64px;left:0;right:0;background:var(--card);border:1.5px solid var(--ink);border-radius:16px;box-shadow:0 18px 40px rgba(20,20,20,.2);overflow:hidden;z-index:80;text-align:left;">
+              <div class="sg-pop" style="position:absolute;top:64px;left:0;right:0;background:var(--card);border:1.5px solid var(--ink);border-radius:16px;box-shadow:0 18px 40px rgb(var(--ink-rgb) / .2);overflow:hidden;z-index:80;text-align:left;">
                 {#each arr(v.suggestions) as s}
                   <button onmousedown={s?.go} onmouseenter={s?.hover} class={s?.cls}><span class="sg-cv"><V n={s?.cv} /></span><span class="sg-t"><span class="t"><V n={s?.title} /></span><span class="a"><V n={s?.author} /></span></span><span class="s"><V n={s?.sub} /></span></button>
                 {/each}
@@ -432,14 +436,14 @@
           <div class="st-cap">by number of organisations that fund, own or supply them</div>
           <div style="border-top:1.5px solid var(--ink);">
             {#each arr(v.topBooks) as tb}
-              <a href={U(tb?.href)} onclick={tb?.go} style="box-sizing:border-box;color:inherit;text-decoration:none;display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(20,20,20,.15);cursor:pointer;padding:12px 4px;font-family:inherit;" class={hc("background:var(--card);")}>
+              <a href={U(tb?.href)} onclick={tb?.go} style="box-sizing:border-box;color:inherit;text-decoration:none;display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgb(var(--ink-rgb) / .15);cursor:pointer;padding:12px 4px;font-family:inherit;" class={hc("background:var(--card);")}>
                 <div style="display:flex;align-items:baseline;gap:12px;">
                   <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;opacity:.5;width:22px;"><V n={tb?.rank} /></span>
                   <span style={S(v.statTitle)}><V n={tb?.title} /></span>
                   <span style={S(v.statCapBook)}><V n={tb?.author} /></span>
                   <span style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:12px;">&times;<V n={tb?.count} /></span>
                 </div>
-                <div style="height:6px;background:rgba(20,20,20,.08);border-radius:3px;margin:8px 0 0 34px;overflow:hidden;">
+                <div style="height:6px;background:rgb(var(--ink-rgb) / .08);border-radius:3px;margin:8px 0 0 34px;overflow:hidden;">
                   <div data-statbar style={S(tb?.bar)}></div>
                 </div>
               </a>
@@ -453,7 +457,7 @@
           <div class="st-cap">by number of organisations they fund, own or supply</div>
           <div style="border-top:1.5px solid var(--ink);">
             {#each arr(v.topAuthors) as ta}
-              <a href={U(ta?.href)} onclick={ta?.go} style="box-sizing:border-box;color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(20,20,20,.15);cursor:pointer;padding:12px 4px;font-family:inherit;" class={hc("background:var(--card);")}>
+              <a href={U(ta?.href)} onclick={ta?.go} style="box-sizing:border-box;color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgb(var(--ink-rgb) / .15);cursor:pointer;padding:12px 4px;font-family:inherit;" class={hc("background:var(--card);")}>
                 <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;opacity:.5;width:22px;"><V n={ta?.rank} /></span>
                 <span style={S(v.statTitle)}><V n={ta?.name} /></span>
                 <span style={S(v.statCapWorks)}><V n={ta?.works} /></span>
