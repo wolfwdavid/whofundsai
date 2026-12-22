@@ -27,7 +27,7 @@
         <div style="{{ hdrSearchWrap }}">
           <input value="{{ q }}" onChange="{{ onQ }}" onKeyDown="{{ onKey }}" onFocus="{{ onFocusHeader }}" onBlur="{{ onBlur }}" placeholder="{{ hdrPh }}" aria-label="Search a company or investor" style="{{ hdrInput }}"></input>
           <sc-if value="{{ showHeaderSuggest }}" hint-placeholder-val="{{ false }}">
-            <div class="sg-pop" style="position:absolute;top:46px;right:0;width:min(380px, calc(100vw - 40px));background:var(--card);border:1.5px solid var(--ink);border-radius:14px;box-shadow:0 18px 40px rgba(20,20,20,.18);overflow:hidden;z-index:80;">
+            <div class="sg-pop" style="position:absolute;top:46px;right:0;width:min(380px, calc(100vw - 40px));background:var(--card);border:1.5px solid var(--ink);border-radius:14px;box-shadow:0 18px 40px rgb(var(--ink-rgb) / .18);overflow:hidden;z-index:80;">
               <sc-for list="{{ suggestions }}" as="s" hint-placeholder-count="0">
                 <button onMouseDown="{{ s.go }}" onMouseEnter="{{ s.hover }}" class="{{ s.cls }}"><span class="sg-cv">{{ s.cv }}</span><span class="sg-t"><span class="t">{{ s.title }}</span><span class="a">{{ s.author }}</span></span><span class="s">{{ s.sub }}</span></button>
               </sc-for>
@@ -37,7 +37,8 @@
       </sc-if>
       <sc-if value="{{ navText }}" hint-placeholder-val="{{ true }}">
         <div style="display:flex;align-items:center;">
-          <button onClick="{{ goNetwork }}" style="{{ navBtnNetwork }}" style-hover="color:var(--accent);">Network</button>
+          <button onClick="{{ goNetwork }}" style="{{ navBtnNetwork }}" style-hover="color:var(--accent);">Map</button>
+          <button onClick="{{ goNew }}" style="{{ navBtnNew }}" style-hover="color:var(--accent);">Deals</button>
           <button onClick="{{ goStats }}" style="{{ navBtnStats }}" style-hover="color:var(--accent);">Stats</button>
           <button onClick="{{ goAbout }}" style="{{ navBtnAbout }}" style-hover="color:var(--accent);">About</button>
         </div>
@@ -59,12 +60,14 @@
   </div>
   </sc-if>
 
+  <sc-if value="{{ pgChart }}"><chart-view></chart-view></sc-if>
+
   <sc-if value="{{ pgHome }}" hint-placeholder-val="{{ true }}">
     <div data-screen-label="Home" style="position:relative;min-height:100dvh;overflow:hidden;">
       <div data-wall="1" style="{{ wallStyle }}">
         <sc-for list="{{ wallCovers }}" as="w" hint-placeholder-count="24">
           <div onClick="{{ w.go }}" data-bk="{{ w.id }}" style="{{ w.wrap }}" style-hover="z-index:80;">
-            <div data-hb="1" style="{{ w.inner }}" style-hover="transform:translateY(-8px) scale(1.1);box-shadow:0 16px 34px rgba(20,20,20,.3);">
+            <div data-hb="1" style="{{ w.inner }}" style-hover="transform:translateY(-8px) scale(1.1);box-shadow:0 16px 34px rgb(var(--ink-rgb) / .3);">
               {{ w.cv }}
             </div>
           </div>
@@ -104,9 +107,9 @@
           <h1 style="{{ heroH1 }}">Every AI company<br>has someone behind it.</h1>
           <p style="{{ heroP }}">WhoFundsAI maps AI companies, the investors behind them, and the deals that tie them together. Every link is a dated, sourced deal.{{ introTail }}</p>
           <div style="{{ heroSearchWrap }}">
-            <input value="{{ q }}" onChange="{{ onQ }}" onKeyDown="{{ onKey }}" onFocus="{{ onFocusHome }}" onBlur="{{ onBlur }}" placeholder="{{ homePlaceholder }}" style="width:100%;height:56px;border:1.5px solid var(--ink);border-radius:999px;padding:0 26px;font-size:16.5px;background:var(--paper);color:var(--ink);font-family:inherit;box-sizing:border-box;box-shadow:0 4px 0 rgba(20,20,20,.9);"></input>
+            <input value="{{ q }}" onChange="{{ onQ }}" onKeyDown="{{ onKey }}" onFocus="{{ onFocusHome }}" onBlur="{{ onBlur }}" placeholder="{{ homePlaceholder }}" style="width:100%;height:56px;border:1.5px solid var(--ink);border-radius:999px;padding:0 26px;font-size:16.5px;background:var(--paper);color:var(--ink);font-family:inherit;box-sizing:border-box;box-shadow:0 4px 0 rgb(var(--ink-rgb) / .9);"></input>
             <sc-if value="{{ showHomeSuggest }}" hint-placeholder-val="{{ false }}">
-              <div class="sg-pop" style="position:absolute;top:64px;left:0;right:0;background:var(--card);border:1.5px solid var(--ink);border-radius:16px;box-shadow:0 18px 40px rgba(20,20,20,.2);overflow:hidden;z-index:80;text-align:left;">
+              <div class="sg-pop" style="position:absolute;top:64px;left:0;right:0;background:var(--card);border:1.5px solid var(--ink);border-radius:16px;box-shadow:0 18px 40px rgb(var(--ink-rgb) / .2);overflow:hidden;z-index:80;text-align:left;">
                 <sc-for list="{{ suggestions }}" as="s" hint-placeholder-count="0">
                   <button onMouseDown="{{ s.go }}" onMouseEnter="{{ s.hover }}" class="{{ s.cls }}"><span class="sg-cv">{{ s.cv }}</span><span class="sg-t"><span class="t">{{ s.title }}</span><span class="a">{{ s.author }}</span></span><span class="s">{{ s.sub }}</span></button>
                 </sc-for>
@@ -413,14 +416,14 @@
           <div class="st-cap">by number of organisations that fund, own or supply them</div>
           <div style="border-top:1.5px solid var(--ink);">
             <sc-for list="{{ topBooks }}" as="tb" hint-placeholder-count="8">
-              <a href="{{ tb.href }}" onClick="{{ tb.go }}" style="box-sizing:border-box;color:inherit;text-decoration:none;display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(20,20,20,.15);cursor:pointer;padding:12px 4px;font-family:inherit;" style-hover="background:var(--card);">
+              <a href="{{ tb.href }}" onClick="{{ tb.go }}" style="box-sizing:border-box;color:inherit;text-decoration:none;display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgb(var(--ink-rgb) / .15);cursor:pointer;padding:12px 4px;font-family:inherit;" style-hover="background:var(--card);">
                 <div style="display:flex;align-items:baseline;gap:12px;">
                   <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;opacity:.5;width:22px;">{{ tb.rank }}</span>
                   <span style="{{ statTitle }}">{{ tb.title }}</span>
                   <span style="{{ statCapBook }}">{{ tb.author }}</span>
                   <span style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:12px;">&times;{{ tb.count }}</span>
                 </div>
-                <div style="height:6px;background:rgba(20,20,20,.08);border-radius:3px;margin:8px 0 0 34px;overflow:hidden;">
+                <div style="height:6px;background:rgb(var(--ink-rgb) / .08);border-radius:3px;margin:8px 0 0 34px;overflow:hidden;">
                   <div data-statbar style="{{ tb.bar }}"></div>
                 </div>
               </a>
@@ -434,7 +437,7 @@
           <div class="st-cap">by number of organisations they fund, own or supply</div>
           <div style="border-top:1.5px solid var(--ink);">
             <sc-for list="{{ topAuthors }}" as="ta" hint-placeholder-count="8">
-              <a href="{{ ta.href }}" onClick="{{ ta.go }}" style="box-sizing:border-box;color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(20,20,20,.15);cursor:pointer;padding:12px 4px;font-family:inherit;" style-hover="background:var(--card);">
+              <a href="{{ ta.href }}" onClick="{{ ta.go }}" style="box-sizing:border-box;color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgb(var(--ink-rgb) / .15);cursor:pointer;padding:12px 4px;font-family:inherit;" style-hover="background:var(--card);">
                 <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;opacity:.5;width:22px;">{{ ta.rank }}</span>
                 <span style="{{ statTitle }}">{{ ta.name }}</span>
                 <span style="{{ statCapWorks }}">{{ ta.works }}</span>

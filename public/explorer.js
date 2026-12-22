@@ -129,7 +129,7 @@
     };
     // the new site keeps the lines plain: colour says in / out, no arrowheads
     var heads = !self._vNext();
-    var svgKids = heads ? [h('defs', { key: 'd' }, arrow('bjxA-out', '#9c3d22'), arrow('bjxA-in', '#2f5590'), arrow('bjxA-both', '#141414'))] : [];
+    var svgKids = heads ? [h('defs', { key: 'd' }, arrow('bjxA-out', '#e8743b'), arrow('bjxA-in', '#7fa8e6'), arrow('bjxA-both', '#ece8de'))] : [];
     var pills = [];
     lay.items.forEach(function (n) {
       var it = n.it, k = it.k || 'more', id = it.id, isHot = id && id === hot;
@@ -777,7 +777,7 @@
     var step = function (t) {
       var p = Math.min(1, (t - t0) / D);
       c.setTransform(dpr, 0, 0, dpr, 0, 0);
-      c.globalAlpha = 1; c.fillStyle = '#f7f5f0'; c.fillRect(0, 0, W, H);
+      c.globalAlpha = 1; c.fillStyle = '#0b0b0c'; c.fillRect(0, 0, W, H);
       for (var j = 0; j < pts.length; j++) {
         var P2 = pts[j], q = Math.max(0, Math.min(1, (p - P2.d) / 0.82)), e = q < 0.5 ? 4 * q * q * q : 1 - Math.pow(-2 * q + 2, 3) / 2;
         var x = P2.a[0] + (P2.b[0] - P2.a[0]) * e, y = P2.a[1] + (P2.b[1] - P2.a[1]) * e, r = P2.a[2] + (P2.b[2] - P2.a[2]) * e;
