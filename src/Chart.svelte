@@ -1,87 +1,112 @@
 <script>
-  // The wall chart: every organisation as a marker on one zoomable sheet. Columns follow the money
-  // (capital → big tech → compute → models → products → machines), rows are the era it was founded in.
-  // Point at a marker to light up its deals; click to pin it and read them.
+  // The octopus: capital is the body, and each arm is one part of the AI industry, with its companies
+  // strung along it oldest (near the body) to newest (at the tip). Point at a marker to light up its
+  // deals; click to pin it and read them.
   import { U } from './lib/shim.js';
 
   let { c } = $props(); // { all, books, links, notes, open(id), sector(b) } from the app logic
 
-  const LANES = [
-    { t: 'Capital', cap: 'funds that put money in', shape: 'diamond', sectors: ['SOVEREIGN & STATE', 'VENTURE CAPITAL'] },
-    { t: 'Big tech', cap: 'incumbents that fund, buy and supply', shape: 'block', sectors: ['BIG TECH'] },
-    { t: 'Compute', cap: 'chips, clouds and data centres', shape: 'square', sectors: ['CHIPS', 'CLOUD & COMPUTE'] },
-    { t: 'Models', cap: 'labs that train foundation models', shape: 'hex', sectors: ['FOUNDATION MODELS'] },
-    { t: 'Products', cap: 'companies building on the models', shape: 'circle',
-      sectors: ['CODING', 'ENTERPRISE & AGENTS', 'SEARCH & CONSUMER', 'MEDIA GENERATION', 'DATA & TOOLING', 'HEALTH & SCIENCE'] },
-    { t: 'Machines', cap: 'robots, vehicles and defence', shape: 'tri', sectors: ['ROBOTICS & AUTONOMY', 'DEFENSE'] }
+  const ARMS = [
+    { t: 'Big tech', sectors: ['BIG TECH'] },
+    { t: 'Chips', sectors: ['CHIPS'] },
+    { t: 'Cloud', sectors: ['CLOUD & COMPUTE'] },
+    { t: 'Labs', sectors: ['FOUNDATION MODELS'] },
+    { t: 'Coding', sectors: ['CODING'] },
+    { t: 'Enterprise & data', sectors: ['ENTERPRISE & AGENTS', 'DATA & TOOLING', 'MISC'] },
+    { t: 'Media & consumer', sectors: ['MEDIA GENERATION', 'SEARCH & CONSUMER', 'HEALTH & SCIENCE'] },
+    { t: 'Machines', sectors: ['ROBOTICS & AUTONOMY', 'DEFENSE'] }
   ];
-  const SECTOR = { 'SOVEREIGN & STATE': 'State funds', 'VENTURE CAPITAL': 'Investors', 'BIG TECH': 'Big tech', 'CHIPS': 'Chips',
-    'CLOUD & COMPUTE': 'Cloud', 'FOUNDATION MODELS': 'Labs', 'CODING': 'Coding', 'ENTERPRISE & AGENTS': 'Enterprise',
+  const BODY = ['VENTURE CAPITAL', 'SOVEREIGN & STATE'];
+  const SECTOR = { 'SOVEREIGN & STATE': 'State fund', 'VENTURE CAPITAL': 'Investor', 'BIG TECH': 'Big tech', 'CHIPS': 'Chips',
+    'CLOUD & COMPUTE': 'Cloud', 'FOUNDATION MODELS': 'Lab', 'CODING': 'Coding', 'ENTERPRISE & AGENTS': 'Enterprise',
     'SEARCH & CONSUMER': 'Consumer', 'MEDIA GENERATION': 'Media', 'DATA & TOOLING': 'Data', 'HEALTH & SCIENCE': 'Health',
     'ROBOTICS & AUTONOMY': 'Robotics', 'DEFENSE': 'Defense' };
-  const ERAS = [ // newest at the top, like strata
-    { t: 'Generative AI boom', y: '2023 – now', a: 2023, b: 9999 },
-    { t: 'Foundation models', y: '2020 – 2022', a: 2020, b: 2022 },
-    { t: 'Deep learning', y: '2012 – 2019', a: 2012, b: 2019 },
-    { t: 'Cloud & mobile', y: '2004 – 2011', a: 2004, b: 2011 },
-    { t: 'The web', y: '1990 – 2003', a: 1990, b: 2003 },
-    { t: 'Before the web', y: 'to 1989', a: 1, b: 1989 },
-    { t: 'Year not listed', y: '', a: 0, b: 0 }
-  ];
   const DEAL = { investment: 'Investment', acquisition: 'Acquisition', partnership: 'Partnership', compute: 'Compute deal', spinout: 'Spinout' };
-  const COL = 158, ROW = 30, LEFT = 330, TOP = 190, LANE_GAP = 54, SEC_GAP = 26, MAX_ROWS = 10;
+  const GAP = 300, ROW = 30, TOP = 250, REACH = 300, LABEL = 172, THICK = 84; // arm spacing, node spacing, room for curls, arm root length, label width, arm thickness at the root
 
   function shapePath(shape, r) {
     if (shape === 'diamond') return `M0 ${-r}L${r} 0 0 ${r} ${-r} 0Z`;
-    if (shape === 'block') { const s = r * 1.05; return `M${-s} ${-s}h${2 * s}v${2 * s}h${-2 * s}Z`; }
-    if (shape === 'square') { const s = r * 0.82; return `M${-s} ${-s}h${2 * s}v${2 * s}h${-2 * s}Z`; }
-    if (shape === 'hex') return 'M' + [0, 1, 2, 3, 4, 5].map((i) => (Math.cos(Math.PI / 3 * i) * r).toFixed(1) + ' ' + (Math.sin(Math.PI / 3 * i) * r).toFixed(1)).join('L') + 'Z';
-    if (shape === 'tri') return `M0 ${-r}L${r * 0.95} ${r * 0.78} ${-r * 0.95} ${r * 0.78}Z`;
     return `M${-r} 0a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`;
   }
+  const f1 = (n) => Math.round(n * 10) / 10;
 
   // ---------- layout (world units) ----------
   const L = $derived.by(() => {
-    const all = c.all, eraOf = (b) => ERAS.findIndex((e) => (b.year || 0) >= e.a && (b.year || 0) <= e.b);
-    const cell = {}, secs = [];
-    for (const b of all) { const k = c.sector(b) + '|' + eraOf(b); (cell[k] = cell[k] || []).push(b); }
-    let x = LEFT;
-    const lanes = LANES.map((ln) => {
-      const x0 = x;
-      const ss = ln.sectors.map((name) => {
-        const counts = ERAS.map((_, e) => (cell[name + '|' + e] || []).length);
-        const cols = Math.max(1, Math.min(5, Math.ceil(Math.max(...counts) / MAX_ROWS)));
-        const s = { name, label: SECTOR[name] || name, x, cols, w: cols * COL, shape: ln.shape, counts };
-        x += s.w + SEC_GAP; secs.push(s); return s;
-      }).filter((s) => s.counts.some(Boolean) || (x -= s.w + SEC_GAP, secs.pop(), false));
-      x += LANE_GAP - SEC_GAP;
-      return { ...ln, x0, x1: x - LANE_GAP, ss };
-    }).filter((ln) => ln.ss.length);
-    let y = TOP;
-    const eras = ERAS.map((e, i) => {
-      const rows = Math.max(0, ...secs.map((s) => Math.ceil(s.counts[i] / s.cols)));
-      const band = { ...e, i, y0: y, h: rows ? rows * ROW + 46 : 0 };
-      y += band.h; return band;
-    }).filter((e) => e.h);
-    const W = x - LANE_GAP + 60, H = y + 130;
+    const by = {};
+    for (const b of c.all) (by[c.sector(b)] = by[c.sector(b)] || []).push(b);
+    const groups = ARMS.map((a) => ({ ...a, list: a.sectors.flatMap((s) => by[s] || []) })).filter((a) => a.list.length);
+    const funders = BODY.flatMap((s) => by[s] || []);
+    const maxN = Math.max(...groups.map((g) => g.list.length));
+    const left = 130, W = left + groups.length * GAP + 70;
+    const cx = left + (groups.length * GAP - (GAP - LABEL)) / 2;      // middle of the arm columns
+    const yBase = TOP + maxN * ROW, yCrown = yBase + REACH;         // arms go straight from yBase up; the head sits at yCrown
     const nodes = [], pos = {};
-    for (const s of secs) for (const e of eras) {
-      const list = (cell[s.name + '|' + e.i] || []).slice().sort((p, q) => (q.in.length + q.out.length) - (p.in.length + p.out.length) || p.title.localeCompare(q.title));
-      list.forEach((b, k) => {
-        const deg = b.in.length + b.out.length;
-        const n = { id: b.id, b, deg, x: s.x + 16 + (k % s.cols) * COL, y: e.y0 + 40 + Math.floor(k / s.cols) * ROW,
-          r: 4.2 + Math.sqrt(Math.min(deg, 60)) * 1.05, shape: s.shape, hub: deg >= 13,
-          name: b.title.length > 21 ? b.title.slice(0, 20) + '…' : b.title };
-        nodes.push(n); pos[b.id] = n;
+    const add = (b, x, y, shape, lx) => {
+      const deg = b.in.length + b.out.length;
+      const n = { id: b.id, b, deg, x: f1(x), y: f1(y), r: 4.4 + Math.sqrt(Math.min(deg, 60)) * 1.05, shape, lx,
+        name: b.title.length > 21 ? b.title.slice(0, 20) + '…' : b.title };
+      nodes.push(n); pos[b.id] = n;
+    };
+
+    // each arm: a root that sweeps out from the head, a gently waving shaft that carries the companies, a curled tip
+    const arms = groups.map((g, i) => {
+      const x0 = left + i * GAP + 26, side = i < groups.length / 2 ? -1 : 1, n = g.list.length;
+      const sway = (y) => x0 + 17 * Math.sin((yBase - y) / 92 + i * 1.7) * (1 - Math.exp(-(yBase - y) / 70));
+      const pts = [];
+      const p0 = { x: cx + (i - (groups.length - 1) / 2) * 92, y: yCrown + 40 }, c1 = { x: p0.x, y: yCrown - 170 }, c2 = { x: x0, y: yBase + 190 }, p3 = { x: x0, y: yBase };
+      for (let k = 0; k <= 26; k++) {
+        const u = k / 26, v = 1 - u;
+        pts.push({ x: v * v * v * p0.x + 3 * v * v * u * c1.x + 3 * v * u * u * c2.x + u * u * u * p3.x, y: v * v * v * p0.y + 3 * v * v * u * c1.y + 3 * v * u * u * c2.y + u * u * u * p3.y, root: true });
+      }
+      const yEnd = yBase - n * ROW - 14;
+      for (let y = yBase - 10; y > yEnd; y -= 10) pts.push({ x: sway(y), y });
+      const R = 60, ex = sway(yEnd), turns = 1.75 * Math.PI;
+      for (let k = 0; k <= 44; k++) {
+        const th = (k / 44) * turns, r = R * (1 - 0.66 * k / 44);
+        pts.push({ x: ex + side * R - side * r * Math.cos(th), y: yEnd - r * Math.sin(th) - (R - r) * 0.25, tip: true });
+      }
+      const edge = [[], []], suckers = [];
+      pts.forEach((p, k) => {
+        const a = pts[Math.max(0, k - 1)], b = pts[Math.min(pts.length - 1, k + 1)], d = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+        const nx = -(b.y - a.y) / d, ny = (b.x - a.x) / d, wd = THICK * Math.pow(1 - k / (pts.length - 1), 1.1) + 6;
+        p.w = wd;
+        edge[0].push(f1(p.x + nx * wd / 2) + ' ' + f1(p.y + ny * wd / 2));
+        edge[1].unshift(f1(p.x - nx * wd / 2) + ' ' + f1(p.y - ny * wd / 2));
+        if ((p.root || p.tip) && k % 2 === 0 && wd > 9) suckers.push({ x: f1(p.x - side * nx * wd * 0.2), y: f1(p.y - side * ny * wd * 0.2), r: f1(wd * 0.14) });
       });
+      g.list.slice().sort((p, q) => ((p.year || 9999) - (q.year || 9999)) || p.title.localeCompare(q.title)).forEach((b, k) => {
+        const y = yBase - (k + 0.7) * ROW;
+        add(b, sway(y), y, 'circle', THICK * Math.pow(1 - (27 + (yBase - y) / 10) / (pts.length - 1), 1.1) / 2 + 13);
+      });
+      const tw = g.t.length * 17 + 40;
+      return { t: g.t, d: 'M' + edge[0].join('L') + 'L' + edge[1].join('L') + 'Z', suckers, box: { x: f1(ex + side * 30 - tw / 2), y: f1(yEnd - 150), w: tw, cx: f1(ex + side * 30) } };
+    });
+
+    // the body: funders sit on a staggered grid inside the mantle, the most connected nearest its middle
+    let rx = 640, ry = 400, slots = [];
+    const headY = yCrown + 110, top = headY + 70;
+    for (let grow = 0; grow < 12; grow++, rx *= 1.05, ry *= 1.05) {
+      slots = [];
+      for (let j = 0, y = top + 70; y < top + 2 * ry - 44; j++, y += 44) {
+        const sn = (y - top - ry) / ry, hw = rx * Math.sqrt(Math.max(0, 1 - sn * sn)) * (1 + 0.13 * sn) - 70;
+        for (let x = cx - hw + (j % 2) * 91; x < cx + hw - LABEL + 40; x += 182) slots.push({ x, y });
+      }
+      if (slots.length >= funders.length) break;
     }
-    const guides = secs.flatMap((s) => Array.from({ length: s.cols }, (_, k) => s.x + 16 + k * COL));
-    return { lanes, secs, eras, nodes, pos, guides, W, H };
+    const mid = { x: cx - 60, y: top + ry };
+    slots.sort((a, b) => Math.hypot(a.x - mid.x, (a.y - mid.y) * 1.6) - Math.hypot(b.x - mid.x, (b.y - mid.y) * 1.6));
+    funders.slice().sort((p, q) => (q.in.length + q.out.length) - (p.in.length + p.out.length) || p.title.localeCompare(q.title))
+      .forEach((b, k) => { if (slots[k]) add(b, slots[k].x, slots[k].y, 'diamond', 0); });
+    nodes.forEach((n) => { if (!n.lx) n.lx = n.r + 7; });
+
+    const egg = 'M' + Array.from({ length: 72 }, (_, k) => { const a = k / 72 * 2 * Math.PI; return f1(cx + rx * Math.cos(a) * (1 + 0.13 * Math.sin(a))) + ' ' + f1(top + ry + ry * Math.sin(a)); }).join('L') + 'Z';
+    return { arms, nodes, pos, W, H: top + 2 * ry + 110, cx, head: { y: headY, rx: 400, ry: 150 }, mantle: egg, funders: funders.length };
   });
 
   const curve = (a, b) => {
-    const dx = b.x - a.x, bow = Math.abs(dx) < 60 ? 90 : dx * 0.5;
-    return `M${a.x} ${a.y}C${a.x + bow} ${a.y} ${b.x - (Math.abs(dx) < 60 ? -90 : bow)} ${b.y} ${b.x} ${b.y}`;
+    const dx = b.x - a.x, dy = b.y - a.y;
+    if (Math.abs(dx) < 60) return `M${a.x} ${a.y}C${a.x - 110} ${a.y} ${b.x - 110} ${b.y} ${b.x} ${b.y}`;
+    return `M${a.x} ${a.y}C${a.x} ${a.y + dy * 0.55} ${b.x} ${b.y - dy * 0.55} ${b.x} ${b.y}`;
   };
 
   // ---------- state ----------
@@ -210,25 +235,26 @@
 <!-- svelte-ignore a11y_no_static_element_interactions, a11y_click_events_have_key_events -->
 <div class="chart" class:far={view.z < 0.62} bind:this={host} bind:clientWidth={w} bind:clientHeight={h}
   onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up} onclick={clickSheet}>
-  <svg width={w} height={h} role="img" aria-label="Chart of AI organisations and the deals between them">
+  <svg width={w} height={h} role="img" aria-label="Octopus chart of AI organisations and the deals between them">
     <g transform="translate({view.x} {view.y}) scale({view.z})" style="--mk:{mk}" class:has-active={!!lit} class:has-filter={!!matchSet}>
-      <!-- sheet furniture: era bands, lanes, guides -->
-      {#each L.eras as e}
-        <line class="rule" x1="40" x2={L.W - 30} y1={e.y0} y2={e.y0} />
-        <text class="era" x="56" y={e.y0 + 58}>{e.t}</text>
-        <text class="era-y" x="56" y={e.y0 + 86}>{e.y}</text>
+      <defs>
+        <pattern id="stipple" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" /><circle cx="6.5" cy="6.5" r=".8" /></pattern>
+      </defs>
+      <!-- the octopus: arms first, then the head over their roots, then the mantle -->
+      {#each L.arms as a}
+        <path class="flesh" d={a.d} /><path class="skin" d={a.d} />
+        {#each a.suckers as s}<circle class="sucker" cx={s.x} cy={s.y} r={s.r} />{/each}
+        <rect class="box" x={a.box.x} y={a.box.y} width={a.box.w} height="56" />
+        <text class="box-t" x={a.box.cx} y={a.box.y + 39}>{a.t}</text>
       {/each}
-      <line class="rule" x1="40" x2={L.W - 30} y1={L.H - 130} y2={L.H - 130} />
-      {#each L.guides as gx}<line class="guide" x1={gx} x2={gx} y1={TOP} y2={L.H - 130} />{/each}
-      {#each L.lanes as ln, i}
-        {#if i}<line class="rule" x1={ln.x0 - LANE_GAP / 2} x2={ln.x0 - LANE_GAP / 2} y1="70" y2={L.H - 30} />{/if}
-        <text class="lane" x={ln.x0} y="128">{ln.t}</text>
-        <text class="lane-cap" x={ln.x0 + 2} y="160">{ln.cap}</text>
-        {#each ln.ss as s}
-          <rect class="box" x={s.x} y={L.H - 104} width={s.w - 8} height="60" />
-          <text class="box-t" x={s.x + (s.w - 8) / 2} y={L.H - 63}>{s.label}</text>
-        {/each}
+      <ellipse class="flesh" cx={L.cx} cy={L.head.y} rx={L.head.rx} ry={L.head.ry} /><ellipse class="skin" cx={L.cx} cy={L.head.y} rx={L.head.rx} ry={L.head.ry} />
+      <path class="flesh" d={L.mantle} /><path class="skin" d={L.mantle} />
+      {#each [-1, 1] as s}
+        <ellipse class="eye" cx={L.cx + s * 285} cy={L.head.y - 18} rx="46" ry="34" />
+        <rect class="pupil" x={L.cx + s * 285 - 27} y={L.head.y - 26} width="54" height="15" rx="7" />
       {/each}
+      <text class="title" x={L.cx} y={L.head.y + 14}>Capital</text>
+      <text class="title-cap" x={L.cx} y={L.head.y + 50}>{L.funders} investors and state funds: where the money comes from</text>
 
       <!-- every link, faint; then the active organisation's deals on top -->
       <path class="web" d={web} />
@@ -238,23 +264,23 @@
       {/if}
 
       {#each L.nodes as n (n.id)}
-        <g class="node" class:hub={n.hub} class:on={lit && lit.n.id === n.id} class:nb={lit && lit.set.has(n.id)}
+        <g class="node" class:on={lit && lit.n.id === n.id} class:nb={lit && lit.set.has(n.id)}
           class:off={matchSet && !matchSet.has(n.id)} class:sel={sel === n.id}
           transform="translate({n.x} {n.y})"
           onpointerenter={(e) => { if (e.pointerType === 'mouse' && !ptrs.size) hover = n.id; }}
           onpointerleave={() => { if (hover === n.id) hover = null; }}
           onclick={() => clickNode(n.id)}>
-          <rect class="hit" x={-n.r - 4} y="-14" width={COL - 6} height="28" />
+          <rect class="hit" x={-n.r - 4} y="-14" width={LABEL} height="28" />
           <path class="mark" class:solid={n.b.in.length > 0} d={shapePath(n.shape, n.r)} />
-          <text class="lab" x={n.r + 7} y="-1">{n.name}</text>
-          <text class="sub" x={n.r + 7} y="10.5">{n.b.year ? '(' + n.b.year + ')' : ''}{n.deg > 1 ? ' ' + n.deg + ' links' : ''}</text>
+          <text class="lab" x={n.lx} y="-1">{n.name}</text>
+          <text class="sub" x={n.lx} y="10.5">{n.b.year ? '(' + n.b.year + ')' : ''}{n.deg > 1 ? ' ' + n.deg + ' links' : ''}</text>
           <title>{n.b.title}</title>
         </g>
       {/each}
-      <!-- hub names stay readable when the sheet is zoomed out -->
+      <!-- hub names stay readable when the drawing is zoomed out -->
       {#if view.z < 0.62}
         {#each farLabs as f (f.n.id)}
-          <text class="far-lab" class:on={lit && lit.n === f.n} x={f.n.x + f.n.r * mk + 6 / view.z} y={f.n.y + f.fs * 0.35} font-size={f.fs}>{f.n.b.title}</text>
+          <text class="far-lab" class:on={lit && lit.n === f.n} x={f.n.x + Math.max(f.n.lx, f.n.r * mk + 6 / view.z)} y={f.n.y + f.fs * 0.35} font-size={f.fs}>{f.n.b.title}</text>
         {/each}
       {/if}
     </g>
@@ -290,14 +316,10 @@
       <button class="x" aria-label="Hide introduction" onclick={() => (intro = false)}>×</button>
       <div class="eyebrow">Who funds AI</div>
       <h1>Every AI company has someone behind it.</h1>
-      <p>{c.all.length} organisations and {c.links.length} links between them, each one a dated, sourced deal. Money runs left to right; the newest companies sit at the top.</p>
+      <p>{c.all.length} organisations and {c.links.length} links between them, each one a dated, sourced deal. The body is the money; every arm is a part of the industry, oldest company at the root, newest at the tip.</p>
       <ul class="legend">
-        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('diamond', 7)} /></svg>investor</li>
-        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('block', 6)} /></svg>big tech</li>
-        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('square', 7)} /></svg>compute</li>
-        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('hex', 7)} /></svg>lab</li>
-        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('circle', 6)} /></svg>product</li>
-        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('tri', 7)} /></svg>machines</li>
+        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('diamond', 7)} /></svg>funder</li>
+        <li><svg viewBox="-10 -10 20 20"><path d={shapePath('circle', 6)} /></svg>company</li>
       </ul>
       <div class="keys"><span><i class="k in"></i>backed by</span><span><i class="k out"></i>backs</span><span><i class="k fill"></i>filled = has backers on file</span></div>
       <div class="hint">Point at a marker to light up its deals · click to pin · scroll or pinch to zoom · drag to move</div>
@@ -346,12 +368,14 @@
   .chart:active { cursor: grabbing; }
   svg { display: block; }
 
-  .rule { stroke: rgb(var(--ink-rgb) / .34); stroke-width: 1.4; stroke-dasharray: 7 7; }
-  .guide { stroke: rgb(var(--ink-rgb) / .13); stroke-width: 1; stroke-dasharray: 2 5; }
-  .lane { font-size: 76px; font-weight: 800; fill: var(--ink); letter-spacing: -.02em; }
-  .lane-cap { font-size: 19px; font-style: italic; fill: rgb(var(--ink-rgb) / .62); }
-  .era { font-size: 33px; font-weight: 700; fill: var(--ink); }
-  .era-y { font: 500 18px 'IBM Plex Mono', monospace; fill: rgb(var(--ink-rgb) / .55); letter-spacing: .06em; }
+  .flesh { fill: var(--paper); }
+  .skin { fill: url(#stipple); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+  pattern circle { fill: rgb(var(--ink-rgb) / .42); }
+  .sucker { fill: var(--paper); stroke: rgb(var(--ink-rgb) / .8); stroke-width: 1.4; }
+  .eye { fill: var(--ink); }
+  .pupil { fill: var(--paper); }
+  .title { font-size: 96px; font-weight: 800; letter-spacing: -.02em; text-anchor: middle; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 16px; stroke-linejoin: round; }
+  .title-cap { font-size: 20px; font-style: italic; text-anchor: middle; fill: rgb(var(--ink-rgb) / .8); paint-order: stroke; stroke: var(--paper); stroke-width: 8px; }
   .box { fill: var(--paper); stroke: var(--ink); stroke-width: 2; }
   .box-t { font-size: 30px; font-weight: 700; fill: var(--ink); text-anchor: middle; }
 
@@ -364,10 +388,10 @@
 
   .node { cursor: pointer; transition: opacity .2s; }
   .hit { fill: transparent; }
-  .mark { transform: scale(var(--mk, 1)); fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; transition: fill .15s, stroke .15s; }
+  .mark { transform: scale(var(--mk, 1)); fill: var(--paper); stroke: var(--ink); stroke-width: 1.8; transition: fill .15s, stroke .15s; }
   .mark.solid { fill: var(--ink); }
-  .lab { font-size: 11.5px; font-weight: 700; fill: var(--ink); }
-  .sub { font: 400 8.5px 'IBM Plex Mono', monospace; fill: rgb(var(--ink-rgb) / .55); }
+  .lab { font-size: 11.5px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
+  .sub { font: 400 8.5px 'IBM Plex Mono', monospace; fill: rgb(var(--ink-rgb) / .7); paint-order: stroke; stroke: var(--paper); stroke-width: 2.5px; }
   .far .lab, .far .sub { display: none; }
   .far-lab { font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: .28em; pointer-events: none; transition: opacity .2s; }
   .far-lab.on { fill: var(--accent); }

@@ -21,6 +21,6 @@ The dataset is two hand-editable files:
 
 ## How it is built
 
-Svelte 5 + Vite. `tools/template.html` is the page markup; `tools/convert-template.mjs` generates `src/App.svelte` from it (do not edit the generated file). `src/lib/app.js` is the application logic, `src/lib/shim.js` connects it to Svelte, `src/Chart.svelte` is the home page wall chart (lanes follow the money, rows are founding eras), and `public/` holds the canvas engine for the sector map, loaded on demand. Colours are tokens in the `:root` rule of `src/app.css`. Internally the engine still calls organisations `books` and links `mentions`.
+Svelte 5 + Vite. `tools/template.html` is the page markup; `tools/convert-template.mjs` generates `src/App.svelte` from it (do not edit the generated file). `src/lib/app.js` is the application logic, `src/lib/shim.js` connects it to Svelte, `src/Chart.svelte` is the home page chart, drawn as an octopus (funders in the body, one arm per part of the industry, companies along each arm from oldest at the root to newest at the tip), and `public/` holds the canvas engine for the sector map, loaded on demand. Colours are tokens in the `:root` rule of `src/app.css`. Internally the engine still calls organisations `books` and links `mentions`.
 
 Pushing to `main` deploys to GitHub Pages. `BASE_PATH` sets the site root (`/<repo>/` on Pages, `/` on a custom domain).
