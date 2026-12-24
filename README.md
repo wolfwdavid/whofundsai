@@ -23,7 +23,9 @@ The dataset is two hand-editable files:
 
 Svelte 5 + Vite. `tools/template.html` is the page markup; `tools/convert-template.mjs` generates `src/App.svelte` from it (do not edit the generated file). `src/lib/app.js` is the application logic, `src/lib/shim.js` connects it to Svelte, `src/Chart.svelte` is the home page: a scrolling wall poster with four bands (products, models, compute, capital), one organisation per row on dotted timelines, over an engraved octopus, and `public/` holds the canvas engine for the sector map, loaded on demand. Colours are tokens in the `:root` rule of `src/app.css`. Internally the engine still calls organisations `books` and links `mentions`.
 
-Pushing to `main` deploys to GitHub Pages. `BASE_PATH` sets the site root (`/<repo>/` on Pages, `/` on a custom domain).
+On the home page the detail panel keeps the pinned marker in view: on wide screens it opens on whichever side leaves the marker clear, and up to 860px wide it is a bottom sheet with the marker scrolled into the gap above it.
+
+Pushing to `main` deploys to GitHub Pages. To preview a build locally under the same path, build with `BASE_PATH=/whofundsai/` (in Git Bash prefix `MSYS_NO_PATHCONV=1`), then `npm run preview`. `BASE_PATH` sets the site root (`/<repo>/` on Pages, `/` on a custom domain).
 
 ## Artwork
 
