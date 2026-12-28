@@ -26,3 +26,9 @@ public/data.js
 public/deals.js
 public/timeline.js
 public/stars-data.js
+
+# local planning notes
+.planning/
+CLAUDE.md
+.claude/
+tasks/*.md
